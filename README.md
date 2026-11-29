@@ -19,16 +19,13 @@ TrueRenderer is a desktop workspace for choosing photographs, developing RAW fil
 
 **Try TrueRenderer in beta.** Request an account at [truerenderer@gmail.com](mailto:truerenderer@gmail.com), then sign in to edit offline.
 
-<details>
-<summary>Installation, release notes and checksums</summary>
+### Installation, release notes and checksums
 
 On macOS, open the PKG installer and launch TrueRenderer from Applications. On Windows 10/11 x64, run the EXE installer and launch TrueRenderer from the Start menu. Quit TrueRenderer before installing an update. Check the release notes for installation details specific to your platform.
 
 [Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.5-macos.20261129) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.2-windows.20261119)
 
 [Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.5-macos.20261129/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.2-windows.20261119/TrueRenderer-0.2.9.2-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
-
-</details>
 
 ## Explore the workspace
 
@@ -60,14 +57,11 @@ In **Tools → Adjustments → Automatic selection**, drag a box around an objec
 
 *The first pass picks up much of the sunlit face of the boulder. Its shaded side can be added with the brush.*
 
-<details>
-<summary><strong>Refine the saved mask</strong></summary>
+#### Refine the saved mask
 
 Click the mask thumbnail in **Layers**, then use **Fit mask** to inspect its boundary. The brush and lasso can both add to or subtract from the saved coverage.
 
 <a href="assets/readme-edit-mask.jpg"><img src="assets/readme-edit-mask.jpg" width="940" alt="The mask editor zoomed to the edge of the boulder with brush and lasso controls"></a>
-
-</details>
 
 ### Retouch light and texture
 
@@ -83,21 +77,17 @@ In a raster project, **Frequency Separation** splits the visible image into inde
 
 *Compare tone and texture at the same sample point before creating the two bands.*
 
-<details>
-<summary><strong>After the split</strong></summary>
+#### After the split
 
 In the same project, switch among **Before**, **Low**, **High** and **Recomposed** to check what each band contains. **Retouch tone** and **Retouch texture** select the corresponding band for the next brush stroke.
 
 <a href="assets/readme-frequency-bands.jpg"><img src="assets/readme-frequency-bands.jpg" width="940" alt="Grand Teton – Winter with the recomposed bands selected and the tone and texture retouch commands visible"></a>
 
-</details>
-
 ## Tool gallery
 
-Expand a section to see each tool in context. Click any screenshot to inspect the controls at full size.
+Click any screenshot to inspect the controls at full size.
 
-<details>
-<summary><strong>Browse, compare and export</strong></summary>
+### Browse, compare and export
 
 #### Photo grid
 
@@ -129,10 +119,7 @@ Choose JPEG, PNG or TIFF, a destination colour profile and the output dimensions
 
 <a href="assets/readme-export-panel.jpg"><img src="assets/readme-export-panel.jpg" width="940" alt="Export settings for Grand Teton – Winter with file format, output profile and dimensions"></a>
 
-</details>
-
-<details>
-<summary><strong>Retouch, transform and draw selections</strong></summary>
+### Retouch, transform and draw selections
 
 <a href="assets/readme-retouch-overview.jpg"><img src="assets/readme-retouch-overview.jpg" width="940" alt="The Tools tab groups retouch brushes, selections, dodge and burn, and warp tools"></a>
 
@@ -208,10 +195,7 @@ Position the mesh over the photograph, then drag its nodes and curve handles to 
 
 <a href="assets/readme-warp-grid.jpg"><img src="assets/readme-warp-grid.jpg" width="940" alt="An editable warp mesh over a national park photograph"></a>
 
-</details>
-
-<details>
-<summary><strong>Light and colour adjustments</strong></summary>
+### Light and colour adjustments
 
 <a href="assets/readme-adjustments-overview.jpg"><img src="assets/readme-adjustments-overview.jpg" width="940" alt="Adjustment palette in Tools beside Grand Teton – Winter"></a>
 
@@ -311,10 +295,7 @@ Adjust four tonal zones and the three boundaries between them. Choose luminance 
 
 <a href="assets/readme-parametric-curve-panel.jpg"><img src="assets/readme-parametric-curve-panel.jpg" width="940" alt="Parametric curves controls on Grand Teton – Winter"></a>
 
-</details>
-
-<details>
-<summary><strong>Layers and local masks</strong></summary>
+### Layers and local masks
 
 Choose **New layer** to keep a correction separate, or select an existing destination. In **Layers**, adjust opacity, tonal fade and shadow or highlight blending. Click the mask thumbnail to edit where the layer acts.
 
@@ -349,8 +330,6 @@ Choose the start and end of a brightness range and soften its boundaries with fe
 Sample a colour on the photograph and control the hue, chroma and luminance widths of its range. Feather the transition and combine it with other mask components to refine the target area.
 
 <a href="assets/readme-mask-color.jpg"><img src="assets/readme-mask-color.jpg" width="940" alt="Colour mask in the Layers workspace"></a>
-
-</details>
 
 ## Workspace themes
 
