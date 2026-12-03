@@ -12,7 +12,7 @@ TrueRenderer is a desktop workspace for choosing photographs, developing RAW fil
 
 | Platform | Download | Version |
 |---|---|---|
-| **macOS · Apple Silicon** | **[Download for Mac — Installer PKG · 68 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.5-macos.20261129/TrueRenderer-0.2.9.5-macos.20261129-arm64.pkg)** | 0.2.9.5 · Beta |
+| **macOS · Apple Silicon** | **[Download for Mac — Installer PKG · 69 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-macos.20261203/TrueRenderer-0.2.9.6.138-macos-arm64.pkg)** | 0.2.9.6.138 · Beta |
 | **Windows · x64** | **[Download for Windows — EXE](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.2-windows.20261119/TrueRenderer-0.2.9.2-Setup-x64.exe)** | 0.2.9.2 · Beta |
 
 <!-- macos-download:end -->
@@ -23,9 +23,9 @@ TrueRenderer is a desktop workspace for choosing photographs, developing RAW fil
 
 On macOS, open the PKG installer and launch TrueRenderer from Applications. On Windows 10/11 x64, run the EXE installer and launch TrueRenderer from the Start menu. Quit TrueRenderer before installing an update. Check the release notes for installation details specific to your platform.
 
-[Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.5-macos.20261129) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.2-windows.20261119)
+[Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.6.138-macos.20261203) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.2-windows.20261119)
 
-[Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.5-macos.20261129/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.2-windows.20261119/TrueRenderer-0.2.9.2-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
+[Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-macos.20261203/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.2-windows.20261119/TrueRenderer-0.2.9.2-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
 
 ## Explore the workspace
 
