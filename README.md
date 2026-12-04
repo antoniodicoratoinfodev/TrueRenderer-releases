@@ -13,7 +13,7 @@ TrueRenderer is a desktop workspace for choosing photographs, developing RAW fil
 | Platform | Download | Version |
 |---|---|---|
 | **macOS · Apple Silicon** | **[Download for Mac — Installer PKG · 69 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-macos.20261203/TrueRenderer-0.2.9.6.138-macos-arm64.pkg)** | 0.2.9.6.138 · Beta |
-| **Windows · x64** | **[Download for Windows — EXE](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.2-windows.20261119/TrueRenderer-0.2.9.2-Setup-x64.exe)** | 0.2.9.2 · Beta |
+| **Windows · x64** | **[Download for Windows — Installer EXE · 25 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-windows.20261204/TrueRenderer-0.2.9.6.138-Setup-x64.exe)** | 0.2.9.6.138 · Beta |
 
 <!-- macos-download:end -->
 
@@ -26,15 +26,15 @@ Quit TrueRenderer before installing an update.
 - **Mac:** On an Apple Silicon Mac running macOS 13 or later, open the PKG and follow the installation steps. Launch TrueRenderer from Applications. The beta uses an unsigned installer and an ad-hoc signed app without notarization.
 - **Windows:** On Windows 10 or 11 x64, run the EXE installer and launch TrueRenderer from the Start menu. The beta installer is unsigned.
 
-[Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.6.138-macos.20261203) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.2-windows.20261119)
+[Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.6.138-macos.20261203) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.6.138-windows.20261204)
 
-[Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-macos.20261203/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.2-windows.20261119/TrueRenderer-0.2.9.2-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
+[Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-macos.20261203/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-windows.20261204/TrueRenderer-0.2.9.6.138-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
 
 ## Explore the workspace
 
 These screenshots show the macOS 0.2.9.5 beta (build 112) using the four National Park Service photographs included with the Mac beta. Click an image to open it at full size.
 
-In the macOS 0.2.9.6.138 beta, use **Go to path…** and **Search files and folders…** in **Folders** to find photographs. Use **Find tools** in the top bar to open an editing control. On supported RAW files, **RAW Rendition** offers **Photographic** and **Linear**.
+In the 0.2.9.6.138 beta, use **Go to path…** and **Search files and folders…** in **Folders** to find photographs. Use **Find tools** in the top bar to open an editing control. On supported RAW files, **RAW Rendition** offers **Photographic** and **Linear**.
 
 Start in **Develop** to choose a photo profile, set white balance and balance highlights against shadows. Copy selected adjustments to other frames to give a series a consistent starting point. In the macOS beta, grain has separate controls for strength and size.
 
