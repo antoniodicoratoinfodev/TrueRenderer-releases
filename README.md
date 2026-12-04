@@ -17,11 +17,14 @@ TrueRenderer is a desktop workspace for choosing photographs, developing RAW fil
 
 <!-- macos-download:end -->
 
-**Try TrueRenderer in beta.** Request an account at [truerenderer@gmail.com](mailto:truerenderer@gmail.com), then sign in to edit offline.
+Request beta access by email, then sign in to edit offline. [Contact TrueRenderer](mailto:truerenderer@gmail.com)
 
 ### Installation, release notes and checksums
 
-On macOS, open the PKG installer and launch TrueRenderer from Applications. On Windows 10/11 x64, run the EXE installer and launch TrueRenderer from the Start menu. Quit TrueRenderer before installing an update. Check the release notes for installation details specific to your platform.
+Quit TrueRenderer before installing an update.
+
+- **Mac:** On an Apple Silicon Mac running macOS 13 or later, open the PKG and follow the installation steps. Launch TrueRenderer from Applications. The beta uses an unsigned installer and an ad-hoc signed app without notarization.
+- **Windows:** On Windows 10 or 11 x64, run the EXE installer and launch TrueRenderer from the Start menu. The beta installer is unsigned.
 
 [Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.6.138-macos.20261203) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.2-windows.20261119)
 
@@ -29,7 +32,9 @@ On macOS, open the PKG installer and launch TrueRenderer from Applications. On W
 
 ## Explore the workspace
 
-The photographs below are the four National Park Service samples that ship with TrueRenderer. Each image opens the full-screen view from the macOS 0.2.9.5 beta (build 112). The Windows download is version 0.2.9.2 and has a different feature set.
+These screenshots show the macOS 0.2.9.5 beta (build 112) using the four National Park Service photographs included with the Mac beta. Click an image to open it at full size.
+
+In the macOS 0.2.9.6.138 beta, use **Go to path…** and **Search files and folders…** in **Folders** to find photographs. Use **Find tools** in the top bar to open an editing control. On supported RAW files, **RAW Rendition** offers **Photographic** and **Linear**.
 
 Start in **Develop** to choose a photo profile, set white balance and balance highlights against shadows. Copy selected adjustments to other frames to give a series a consistent starting point. In the macOS beta, grain has separate controls for strength and size.
 
