@@ -14,7 +14,7 @@ TrueRenderer is a desktop workspace for choosing photographs, developing RAW fil
 
 | Platform | Download | Version |
 |---|---|---|
-| **macOS · Apple Silicon** | **[Download for Mac — Installer PKG · 86 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.8.7.155-macos.20261217/TrueRenderer-0.2.8.7.155-macos-arm64.pkg)** | 0.2.8.7.155 · Beta |
+| **macOS · Apple Silicon** | **[Download for Mac — Installer PKG · 86 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.7.155-macos.20261217/TrueRenderer-0.2.9.7.155-macos-arm64.pkg)** | 0.2.9.7.155 · Beta |
 | **Windows · x64** | **[Download for Windows — Installer EXE · 25 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-windows.20261204/TrueRenderer-0.2.9.6.138-Setup-x64.exe)** | 0.2.9.6.138 · Beta |
 
 <!-- macos-download:end -->
@@ -28,13 +28,13 @@ Back up the catalogue and projects, then quit TrueRenderer before updating.
 - **Mac** · On an Apple Silicon Mac running macOS 13 or later, open the PKG and follow the installation steps. Launch TrueRenderer from Applications. The beta uses an unsigned installer and an ad-hoc signed app without notarization.
 - **Windows** · On Windows 10 or 11 x64, run the EXE installer and launch TrueRenderer from the Start menu. The beta installer is unsigned.
 
-[Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.8.7.155-macos.20261217) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.6.138-windows.20261204)
+[Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.7.155-macos.20261217) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.6.138-windows.20261204)
 
-[Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.8.7.155-macos.20261217/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-windows.20261204/TrueRenderer-0.2.9.6.138-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
+[Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.7.155-macos.20261217/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-windows.20261204/TrueRenderer-0.2.9.6.138-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
 
 ## Explore the workspace
 
-These screenshots show **TrueRenderer 0.2.8.7.155 on macOS**. The Mac update adds per-frame film development, editable text and shapes, PSD/PSB exchange and revised Standard previews. The Windows download remains at build 138. Click any screenshot to inspect it at full size.
+These screenshots show **TrueRenderer 0.2.9.7.155 on macOS**. The Mac update adds per-frame film development, editable text and shapes, PSD/PSB exchange and revised Standard previews. The Windows download remains at build 138. Click any screenshot to inspect it at full size.
 
 [Browse and compare](#browse-compare-and-export) · [RAW and previews](#develop-a-photograph) · [Film](#develop-a-film-scan) · [Composition](#compose-a-layered-project) · [PSD and PSB](#exchange-psd-and-psb-files) · [Colour and masks](#sample-a-colour-on-the-photograph)
 
