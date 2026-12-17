@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/truerenderer-logo.png" width="270" alt="TrueRenderer"></p>
+<p align="center"><img src="assets/truerenderer-logo.png" width="135" alt="TrueRenderer"></p>
 
 <h1 align="center">TrueRenderer</h1>
 
