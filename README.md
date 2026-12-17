@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/truerenderer-logo.png" width="270" alt="TrueRenderer"></p>
+
 <h1 align="center">TrueRenderer</h1>
 
 <p align="center"><a href="assets/readme-theme-standard.jpg"><img src="assets/readme-theme-standard.jpg" width="1000" alt="Grand Teton – Sunrise in the Develop workspace with white balance, Light controls and the filmstrip"></a></p>
@@ -58,7 +60,7 @@ Use **Before/After** to check a change. Copy selected adjustments to the rest of
 
 ### Develop a film scan
 
-Install [TrueNegative for Mac](https://github.com/antoniodicoratoinfodev/TrueNegative-releases) separately. Choose **File → Film scanning…**, mark the frames, then send the batch to TrueRenderer. The first import of each TIFF reads its capture record, including orientation, film base, white balance and per-frame development settings.
+With [TrueNegative for Mac](https://github.com/antoniodicoratoinfodev/TrueNegative-releases) installed, choose **File → Film scanning…**, mark the frames, then send the batch to TrueRenderer. The first import of each TIFF reads its capture record, including orientation, film base, white balance and per-frame development settings.
 
 In **Film development**, choose **Auto color** to measure a colour negative, **Manual** to keep precise RGB ranges and a common contrast curve, or **Linear density** to control the density scale. For a curve-only inversion, choose **Positive** before reversing the endpoints. Keep the roll and its capture records together.
 
