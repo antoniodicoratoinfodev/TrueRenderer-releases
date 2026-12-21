@@ -26,7 +26,7 @@ Beta access is available [by email](mailto:truerenderer@gmail.com). Editing work
 - **Mac** · Apple Silicon, macOS 13 or later. The PKG is unsigned. The app is ad-hoc signed and has no Apple notarization.
 - **Windows** · Windows 10 or 11 x64. The EXE installer is unsigned.
 
-The screenshots preview **macOS build 164**, which includes interface changes since the Mac release linked above. **Windows build 138** predates per-frame film development, editable text and shapes, and PSD/PSB exchange.
+The screenshots preview **macOS build 164** and the brush previews show **build 165**. Both include interface changes since the Mac release linked above. **Windows build 138** predates per-frame film development, editable text and shapes, and PSD/PSB exchange.
 
 ### Updating, release notes and checksums
 
@@ -96,9 +96,12 @@ Sixteen adjustments cover exposure, contrast, colour grading and monochrome conv
 
 <a href="assets/readme-vectorscope.jpg"><img src="assets/readme-vectorscope.jpg" width="880" alt="Adjust color showing a sampled sky colour, its target and the radius of the correction on Grand Teton in winter"></a>
 
-### All 16 light and colour adjustments
+### Light and colour controls
 
 <a href="assets/readme-adjustments-overview.jpg"><img src="assets/readme-adjustments-overview.jpg" width="330" alt="The Adjustments palette with search, automatic selection, vectorscope and sixteen layer adjustments"></a>
+
+<details>
+<summary><strong>View all 16 adjustment panels</strong></summary>
 
 | Tool | Controls |
 | --- | --- |
@@ -118,6 +121,8 @@ Sixteen adjustments cover exposure, contrast, colour grading and monochrome conv
 | **Exposure, offset and gamma**<br><br>Applies gain, offset and gamma in sequence. | <a href="assets/readme-exposure-gamma-panel.jpg"><img src="assets/readme-exposure-gamma-panel.jpg" width="290" alt="Exposure, offset and gamma controls"></a> |
 | **Luminance curve**<br><br>Changes contrast while preserving colour differences. | <a href="assets/readme-luminance-curve-panel.jpg"><img src="assets/readme-luminance-curve-panel.jpg" width="290" alt="Luminance curve controls"></a> |
 | **Parametric curves**<br><br>Shapes four adjustable tonal zones in luminance or RGB. | <a href="assets/readme-parametric-curve-panel.jpg"><img src="assets/readme-parametric-curve-panel.jpg" width="290" alt="Parametric curves controls"></a> |
+
+</details>
 
 ## Selections and masks
 
@@ -149,9 +154,20 @@ Clone and healing brushes repair local details on the current layer or a new one
 
 **Frequency separation** splits tone and texture into independently editable layers. The texture layer can retain colour detail or use luminance alone.
 
+### Try a stroke before painting
+
+Right-click the image with Brush, Clone or Heal active. Drag across the preview to try a stroke. Change the radius, hardness or spacing to see the result without marking your photograph.
+
+| Brush · paint a stroke | Clone · copy texture | Heal · match the background |
+| --- | --- | --- |
+| <a href="assets/readme-paint-trial.png"><img src="assets/readme-paint-trial.png" width="284" alt="Blue brush stroke and tip preview"></a> | <a href="assets/readme-clone-trial.png"><img src="assets/readme-clone-trial.png" width="284" alt="Clone preview repeating a warm striped texture"></a> | <a href="assets/readme-heal-trial.png"><img src="assets/readme-heal-trial.png" width="284" alt="Heal preview blending the same texture into blue"></a> |
+
 ### Brushes, repairs, transforms and selections
 
 <a href="assets/readme-retouch-overview.jpg"><img src="assets/readme-retouch-overview.jpg" width="330" alt="Tools showing the layer destination, brush tools, warps and nine selection tools"></a>
+
+<details>
+<summary><strong>View all brush, repair, transform and selection panels</strong></summary>
 
 | Tool | Controls |
 | --- | --- |
@@ -171,6 +187,8 @@ Clone and healing brushes repair local details on the current layer or a new one
 | **Object selection**<br><br>Isolates a subject or its background. | <a href="assets/readme-object-panel.jpg"><img src="assets/readme-object-panel.jpg" width="290" alt="Object selection controls"></a> |
 | **Quick selection**<br><br>Expands a painted selection towards nearby edges. | <a href="assets/readme-quick-selection-panel.jpg"><img src="assets/readme-quick-selection-panel.jpg" width="290" alt="Quick selection controls"></a> |
 | **Magic wand**<br><br>Selects matching colours locally or across the image. | <a href="assets/readme-wand-panel.jpg"><img src="assets/readme-wand-panel.jpg" width="290" alt="Magic wand controls"></a> |
+
+</details>
 
 ### Retouching panels
 
