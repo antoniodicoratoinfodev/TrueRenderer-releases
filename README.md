@@ -26,7 +26,7 @@ Beta access is available [by email](mailto:truerenderer@gmail.com). Editing work
 - **Mac** · Apple Silicon, macOS 13 or later. The PKG is unsigned. The app is ad-hoc signed and has no Apple notarization.
 - **Windows** · Windows 10 or 11 x64. The EXE installer is unsigned.
 
-Screenshots show **macOS build 155**, which adds per-frame film development, editable text and shapes, and PSD/PSB exchange. **Windows build 138** predates these additions.
+The screenshots preview **macOS build 164**, which includes interface changes since the Mac release linked above. **Windows build 138** predates per-frame film development, editable text and shapes, and PSD/PSB exchange.
 
 ### Updating, release notes and checksums
 
@@ -53,7 +53,7 @@ Back up the catalogue and projects, then quit TrueRenderer before updating.
 
 The catalogue organises photos by rating, colour label and keyword. Smart albums update automatically, and stacks keep related frames and virtual copies together.
 
-<a href="assets/readme-grid-panel.jpg"><img src="assets/readme-grid-panel.jpg" width="1000" alt="Four National Park Service samples in the full-screen grid, with the selected photograph in Information"></a>
+<a href="assets/readme-grid-panel.jpg"><img src="assets/readme-grid-panel.jpg" width="1000" alt="Four landscapes in a two-by-two grid with Grand Teton – Sunrise selected and its camera settings on the right"></a>
 
 ### Side-by-side and wipe comparisons
 
@@ -67,8 +67,8 @@ Linked views show the same detail in two frames, side by side or across a movabl
 
 | Tool | Controls |
 | --- | --- |
-| **Information**<br><br>Shows camera and lens data, ratings, labels and keywords. | <a href="assets/readme-information-panel.jpg"><img src="assets/readme-information-panel.jpg" width="290" alt="Information controls"></a> |
-| **History**<br><br>Tracks edits separately for each virtual copy. | <a href="assets/readme-history-panel.jpg"><img src="assets/readme-history-panel.jpg" width="290" alt="History controls"></a> |
+| **Information**<br><br>Shows camera and lens data, ratings, labels and keywords. | <a href="assets/readme-information-panel.jpg"><img src="assets/readme-information-panel.jpg" width="290" alt="Histogram, file details, camera settings and rating for Grand Teton – Sunrise"></a> |
+| **History**<br><br>Tracks edits separately for each virtual copy. | <a href="assets/readme-history-panel.jpg"><img src="assets/readme-history-panel.jpg" width="290" alt="Edit history with an exposure change and the earliest retained state"></a> |
 
 ## RAW development
 
@@ -125,7 +125,7 @@ Automatic selection isolates subjects and portrait features. Nine selection tool
 
 | Automatic selection · mountain peak | Saved mask · edge refinement |
 | --- | --- |
-| <a href="assets/readme-automatic-selection.jpg"><img src="assets/readme-automatic-selection.jpg" width="440" alt="Guided box and foreground and background strokes around a snowy peak with the selection in turquoise"></a> | <a href="assets/readme-edit-mask.jpg"><img src="assets/readme-edit-mask.jpg" width="440" alt="The saved mountain mask and its brush, lasso and edge controls"></a> |
+| <a href="assets/readme-automatic-selection.jpg"><img src="assets/readme-automatic-selection.jpg" width="440" alt="Guided box and foreground and background strokes around a snowy peak with the selection in turquoise"></a> | <a href="assets/readme-edit-mask.jpg"><img src="assets/readme-edit-mask.jpg" width="440" alt="The saved Summit mask in turquoise with brush, lasso and edge controls"></a> |
 
 ### Five mask types and luminance preview
 
@@ -159,7 +159,7 @@ Clone and healing brushes repair local details on the current layer or a new one
 | **Move**<br><br>Positions, rotates and scales photos or layers. | <a href="assets/readme-transform-panel.jpg"><img src="assets/readme-transform-panel.jpg" width="290" alt="Move controls"></a> |
 | **Brush**<br><br>Paints with variable size, hardness, opacity and spacing. | <a href="assets/readme-brush-panel.jpg"><img src="assets/readme-brush-panel.jpg" width="290" alt="Brush controls"></a> |
 | **Eraser**<br><br>Removes pixels with hard or feathered edges. | <a href="assets/readme-eraser-panel.jpg"><img src="assets/readme-eraser-panel.jpg" width="290" alt="Eraser controls"></a> |
-| **Clone**<br><br>Copies texture from a sampled area. | <a href="assets/readme-clone-panel.jpg"><img src="assets/readme-clone-panel.jpg" width="290" alt="Clone controls"></a> |
+| **Clone**<br><br>Copies texture from a sampled area. | <a href="assets/readme-clone-panel.jpg"><img src="assets/readme-clone-panel.jpg" width="290" alt="Clone brush with three source slots, spacing, alignment and sample preview controls"></a> |
 | **Heal**<br><br>Blends sampled texture into the surrounding colour. | <a href="assets/readme-heal-panel.jpg"><img src="assets/readme-heal-panel.jpg" width="290" alt="Heal controls"></a> |
 | **Quick heal**<br><br>Repairs small blemishes using nearby detail automatically. | <a href="assets/readme-quick-heal-panel.jpg"><img src="assets/readme-quick-heal-panel.jpg" width="290" alt="Quick heal controls"></a> |
 | **Freehand selection**<br><br>Traces irregular outlines with optional feathering. | <a href="assets/readme-freehand-panel.jpg"><img src="assets/readme-freehand-panel.jpg" width="290" alt="Freehand selection controls"></a> |
@@ -188,7 +188,7 @@ Liquify reshapes contours with a brush while keeping protected areas intact. An 
 
 ## Layers and composition
 
-<a href="assets/readme-alps.jpg"><img src="assets/readme-alps.jpg" width="1000" alt="The Alpi project in full screen, with a mountain illustration, type and an isolated group in a 20-layer stack"></a>
+<a href="assets/readme-alps.jpg"><img src="assets/readme-alps.jpg" width="1000" alt="The Alpi mountain illustration with editable text and an isolated group in a 20-layer project"></a>
 
 *The Alpi project combines a sunset, vector shapes and editable text in 20 layers.*
 
@@ -214,7 +214,7 @@ JPEG, PNG and TIFF exports support custom dimensions and colour profiles. Compat
 
 ### Export panel
 
-<a href="assets/readme-export-panel.jpg"><img src="assets/readme-export-panel.jpg" width="290" alt="Export controls"></a>
+<a href="assets/readme-export-panel.jpg"><img src="assets/readme-export-panel.jpg" width="290" alt="JPEG export settings for Grand Teton – Sunrise with quality, colour profile and output size"></a>
 
 ### PSD and PSB
 
