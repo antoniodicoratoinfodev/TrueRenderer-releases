@@ -6,7 +6,7 @@
 
 <p align="center">One RAW file. A warm sunrise in colour and a study of the same ridge in black and white.<br>Each version has its own edit history in your local catalogue. The original stays untouched.</p>
 
-<p align="center"><strong><a href="#downloads">Download the beta</a></strong> · <a href="mailto:truerenderer@gmail.com?subject=TrueRenderer%20beta%20access">Request beta access</a> · <a href="#mac-preview">Mac preview · Colour, merging &amp; AI</a> · <a href="#key-features">Key features</a> · <a href="#workspace-themes">Workspace themes</a></p>
+<p align="center"><strong><a href="#downloads">Download the beta</a></strong> · <a href="mailto:truerenderer@gmail.com?subject=TrueRenderer%20beta%20access">Request beta access</a> · <a href="#mac-beta">Mac beta · Colour, merging &amp; AI</a> · <a href="#key-features">Key features</a> · <a href="#workspace-themes">Workspace themes</a></p>
 
 <p align="center"><a href="assets/readme-theme-standard.jpg"><img src="assets/readme-theme-standard.jpg" width="1000" alt="Grand Teton – Sunrise in the Develop workspace with white balance, Light controls and the filmstrip"></a></p>
 
@@ -16,7 +16,7 @@
 
 | Platform | Download | Version |
 |---|---|---|
-| **macOS · Apple Silicon** | **[Download for Mac — Installer PKG · 86 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.7.155-macos.20261217/TrueRenderer-0.2.9.7.155-macos-arm64.pkg)** | 0.2.9.7.155 · Beta |
+| **macOS · Apple Silicon** | **[Download for Mac — Installer PKG · 94 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-macos.20261222/TrueRenderer-0.3.1.0.181-macos-arm64.pkg)** | 0.3.1.0.181 · Beta |
 | **Windows · x64** | **[Download for Windows — Installer EXE · 25 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-windows.20261204/TrueRenderer-0.2.9.6.138-Setup-x64.exe)** | 0.2.9.6.138 · Beta |
 
 <!-- macos-download:end -->
@@ -26,16 +26,16 @@
 - **Mac** · Apple Silicon, macOS 13 or later. The PKG is unsigned. The app is ad-hoc signed and has no Apple notarization.
 - **Windows** · Windows 10 or 11 x64. The EXE installer is unsigned.
 
-**Version differences** · The screenshots show Mac builds 164 and 165. The [Mac preview](#mac-preview) covers newer features through build 180, ahead of the downloads above. Windows build 138 predates per-frame film development, editable text and shapes, and PSD/PSB exchange.
+**Version differences** · The screenshots show Mac builds 164 and 165. The [Mac beta](#mac-beta) is now 0.3.1.0.181. Windows build 138 predates per-frame film development, editable text and shapes, and PSD/PSB exchange.
 
 <details>
 <summary><strong>Updates, release notes and checksums</strong></summary>
 
 For updates, quit TrueRenderer and back up your catalogue and projects before installing.
 
-[Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.7.155-macos.20261217) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.6.138-windows.20261204)
+[Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.3.1.0.181-macos.20261222) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.6.138-windows.20261204)
 
-[Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.7.155-macos.20261217/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-windows.20261204/TrueRenderer-0.2.9.6.138-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
+[Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-macos.20261222/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-windows.20261204/TrueRenderer-0.2.9.6.138-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
 
 </details>
 
@@ -52,9 +52,9 @@ For updates, quit TrueRenderer and back up your catalogue and projects before in
 | [Film development](#film-development) | Bring a roll into the catalogue with a different conversion for each negative. |
 | [Import and export](#import-and-export) | Share layered projects or export finished photographs for print and screen. |
 
-## Mac preview
+## Mac beta
 
-*Mac build 180 · Preview features beyond the downloads above.*
+*TrueRenderer 0.3.1.0.181 for Apple Silicon.*
 
 [Match colour](#colour-across-a-series) · [Merge photos](#merge-photos) · [AI assistant](#ai-assistant) · [RAW camera coverage](#raw-development)
 
@@ -161,10 +161,10 @@ A single white balance correction can carry across an entire shoot. Exposure and
 
 Compatible RAW files offer **Photographic** and **Linear** rendering. The Develop workspace brings together tone curves, lens corrections, noise reduction, sharpening and grain.
 
-**Photographic v6** in the Mac preview refines midtones and colour for selected camera settings, including recognised Sony α7 III and Nikon D850 files. Linear rendering remains available for a neutral starting point.
+**Photographic v6** in the Mac beta refines midtones and colour for selected camera settings, including recognised Sony α7 III and Nikon D850 files. Linear rendering remains available for a neutral starting point.
 
 <details>
-<summary><strong>Mac preview · RAW files tested across 89 camera models</strong></summary>
+<summary><strong>Mac beta · RAW files tested across 89 camera models</strong></summary>
 
 The test set covers 98 original files and 92 recording modes. Compatibility depends on the exact file dimensions, bit depth and compression used by each camera. Other settings on a listed body can produce a different RAW format.
 
@@ -235,7 +235,7 @@ Sixteen adjustments range from precise RGB curves to four-wheel grading and blac
 </details>
 
 <details>
-<summary><strong>24 quick adjustments and a handwritten signature · Mac build 165 preview</strong></summary>
+<summary><strong>24 quick adjustments and a handwritten signature · Mac beta</strong></summary>
 
 Each quick adjustment creates an editable layer. Hue and saturation masks, tonal blending and sky selection narrow its reach. The saturation histogram separates muted, medium and vivid colours. A mask can hold the foreground steady as the night sky gains contrast. A handwritten signature has its own colour, size and position.
 
@@ -248,7 +248,7 @@ Each quick adjustment creates an editable layer. Hue and saturation masks, tonal
 
 </details>
 
-**Photo actions** (Mac preview) · Reusable sequences capture changes to Develop settings and newly added layers in up to 32 steps. A saved `.traction` file repeats the treatment on another photograph. Recorded masks and automatic settings retain their original measurements. One undo reverses the sequence.
+**Photo actions** (Mac beta) · Reusable sequences capture changes to Develop settings and newly added layers in up to 32 steps. A saved `.traction` file repeats the treatment on another photograph. Recorded masks and automatic settings retain their original measurements. One undo reverses the sequence.
 
 ## Selections and masks
 
@@ -283,7 +283,7 @@ Histogram masks can target luminance or an individual RGB channel. This luminanc
 
 ### Live brush previews
 
-*Mac build 165 preview* · The same striped sample produces two different repairs below. The preview shows how radius, hardness and spacing affect the stroke before it touches the photograph.
+*Mac build 165 screenshot* · The same striped sample produces two different repairs below. The preview shows how radius, hardness and spacing affect the stroke before it touches the photograph.
 
 | Brush · paint a stroke | Clone · copy texture | Heal · match the background |
 | --- | --- | --- |
@@ -364,13 +364,13 @@ A selection can become a layer mask. Copying or cutting the selected pixels puts
 
 ## Film development
 
-Two negatives on the same strip can need very different colour corrections. On Mac, TrueRenderer imports TIFF batches from [TrueNegative](https://github.com/antoniodicoratoinfodev/TrueNegative-releases) with each frame’s orientation, film base, white balance and development settings. Colour conversion offers automatic analysis, manual RGB ranges and linear density. In the Mac preview, the combined plan includes launching TrueNegative from the catalogue and sending masters directly back to TrueRenderer.
+Two negatives on the same strip can need very different colour corrections. On Mac, TrueRenderer imports TIFF batches from [TrueNegative](https://github.com/antoniodicoratoinfodev/TrueNegative-releases) with each frame’s orientation, film base, white balance and development settings. Colour conversion offers automatic analysis, manual RGB ranges and linear density. In the Mac beta, the combined plan includes launching TrueNegative from the catalogue and sending masters directly back to TrueRenderer.
 
 ## Import and export
 
 Soft proofing previews the destination profile on screen. JPEG, PNG and TIFF exports support custom dimensions and colour profiles. Compatible RAW files also support DNG mosaic export.
 
-**Mac preview** · Web, Smartphone and Social presets produce sRGB JPEGs with long edges of up to 2,048, 1,600 and 1,350 px respectively. A vertical 4:5 crop fits a 1,080 × 1,350 post. These copies omit camera and GPS metadata.
+**Mac beta** · Web, Smartphone and Social presets produce sRGB JPEGs with long edges of up to 2,048, 1,600 and 1,350 px respectively. A vertical 4:5 crop fits a 1,080 × 1,350 post. These copies omit camera and GPS metadata.
 
 <a href="assets/readme-export-panel.jpg"><img src="assets/readme-export-panel.jpg" width="290" alt="JPEG export settings for Grand Teton – Sunrise with quality, colour profile and output size"></a>
 
@@ -384,7 +384,7 @@ Some effects may flatten, and blending or colours can change in other apps. The 
 
 ## Workspace themes
 
-Floating tools and saved layouts keep the controls you use most within reach. In the **Mac preview**, each edge can hide independently, including the top bars and filmstrip. Individual Develop sections switch off and back on with their settings intact.
+Floating tools and saved layouts keep the controls you use most within reach. In the **Mac beta**, each edge can hide independently, including the top bars and filmstrip. Individual Develop sections switch off and back on with their settings intact.
 
 Six themes, four tab styles and colour or monochrome icons customise the workspace. The cover shows Standard. The other five themes appear below.
 
