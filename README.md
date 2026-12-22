@@ -2,11 +2,11 @@
 
 <h1 align="center">TrueRenderer</h1>
 
-**RAW development, colour grading and layered retouching for macOS and Windows.**
+<p align="center"><strong>RAW development, colour grading and layered retouching for macOS and Windows</strong></p>
 
-TrueRenderer keeps your catalogue and edits on your computer. Virtual copies let you explore different versions of a photograph while preserving the original.
+<p align="center">One RAW file. A warm sunrise in colour and a study of the same ridge in black and white.<br>Each version has its own edit history in your local catalogue. The original stays untouched.</p>
 
-[Download the beta](#downloads) · [Key features](#key-features) · [Workspace themes](#workspace-themes)
+<p align="center"><strong><a href="#downloads">Download the beta</a></strong> · <a href="mailto:truerenderer@gmail.com?subject=TrueRenderer%20beta%20access">Request beta access</a> · <a href="#mac-preview">Mac preview · Colour, merging &amp; AI</a> · <a href="#key-features">Key features</a> · <a href="#workspace-themes">Workspace themes</a></p>
 
 <p align="center"><a href="assets/readme-theme-standard.jpg"><img src="assets/readme-theme-standard.jpg" width="1000" alt="Grand Teton – Sunrise in the Develop workspace with white balance, Light controls and the filmstrip"></a></p>
 
@@ -21,43 +21,128 @@ TrueRenderer keeps your catalogue and edits on your computer. Virtual copies let
 
 <!-- macos-download:end -->
 
-Beta access is available [by email](mailto:truerenderer@gmail.com). Editing works offline after sign-in.
+**[Request beta access by email](mailto:truerenderer@gmail.com)** · Editing works offline after sign-in.
 
 - **Mac** · Apple Silicon, macOS 13 or later. The PKG is unsigned. The app is ad-hoc signed and has no Apple notarization.
 - **Windows** · Windows 10 or 11 x64. The EXE installer is unsigned.
 
-The screenshots preview **macOS build 164** and the brush previews show **build 165**. Both include interface changes since the Mac release linked above. **Windows build 138** predates per-frame film development, editable text and shapes, and PSD/PSB exchange.
+**Version differences** · The screenshots show Mac builds 164 and 165. The [Mac preview](#mac-preview) covers newer features through build 180, ahead of the downloads above. Windows build 138 predates per-frame film development, editable text and shapes, and PSD/PSB exchange.
 
-### Updating, release notes and checksums
+<details>
+<summary><strong>Updates, release notes and checksums</strong></summary>
 
-Back up the catalogue and projects, then quit TrueRenderer before updating.
+For updates, quit TrueRenderer and back up your catalogue and projects before installing.
 
 [Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.7.155-macos.20261217) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.6.138-windows.20261204)
 
 [Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.7.155-macos.20261217/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-windows.20261204/TrueRenderer-0.2.9.6.138-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
 
+</details>
+
 ## Key features
 
-| Workspace | What it does |
+| Workspace | What you can do |
 | --- | --- |
-| [Photo management](#photo-management-and-comparison) | Organises shoots and compares frames at the same magnification. |
-| [RAW development](#raw-development) | Applies a consistent treatment across a series. |
-| [Light and colour](#light-and-colour-adjustments) | Adjusts individual colours, tonal ranges and contrast. |
-| [Selections and masks](#selections-and-masks) | Isolates subjects, portrait features and brightness ranges. |
-| [Retouching](#retouching-and-transformations) | Repairs blemishes and separates fine texture from tone. |
-| [Layers and composition](#layers-and-composition) | Combines photographs, editable text and vector shapes. |
-| [Film development](#film-development) | Converts negatives with settings for each frame. |
-| [Import and export](#import-and-export) | Exchanges layered projects and exports finished photographs. |
+| [Photo management](#photo-management-and-comparison) | Compare the same detail across a burst and group your favourite frames. |
+| [RAW development](#raw-development) | Give a series a consistent look while keeping each frame editable. |
+| [Light and colour](#light-and-colour-adjustments) | Shift the blue of a sky or shape the contrast of a monochrome print. |
+| [Selections and masks](#selections-and-masks) | Isolate a face, a mountain skyline or a narrow band of midtones. |
+| [Retouching](#retouching-and-transformations) | Even out skin tone while keeping fine texture on a separate layer. |
+| [Layers and composition](#layers-and-composition) | Combine photographs, editable type and vector shapes in a single project. |
+| [Film development](#film-development) | Bring a roll into the catalogue with a different conversion for each negative. |
+| [Import and export](#import-and-export) | Share layered projects or export finished photographs for print and screen. |
+
+## Mac preview
+
+*Mac build 180 · Preview features beyond the downloads above.*
+
+[Match colour](#colour-across-a-series) · [Merge photos](#merge-photos) · [AI assistant](#ai-assistant) · [RAW camera coverage](#raw-development)
+
+### Colour across a series
+
+One sunset can set the palette for a whole collection. **Match colour** can extract a look from one photograph, adapt it to a different scene or learn from aligned before-and-after versions of the same shot. The grade stays on an editable layer.
+
+**Check series** previews which photographs would change, which already fit and which need individual attention. A reusable style card can carry a global colour layer between TrueRenderer and TrueNegative. Each frame can retain its own light.
+
+<details>
+<summary><strong>Colour samples, palettes and LUTs</strong></summary>
+
+- **Selective matching** compares regions or links up to six colour pairs. Shadows, midtones and highlights have independent controls, with protection for skin tones, neutrals and up to six chosen hues.
+- **Extract look** estimates a grade from the reference alone. A locked look repeats the same transformation across photographs. A movable divider reveals the change.
+- **Palettes** show HEX, RGB and OKLCH values. Collections hold up to 12 hand-picked colours from different photographs and export to ASE, SVG, CSV or CSS.
+- **3D LUT export** supports sRGB `.cube` at 17³, 33³ or 65³ and Hald 8 as a 16-bit PNG. Native projects read `.cube` grids up to 33³.
+
+</details>
+
+### Merge photos
+
+A landscape can hold detail from the nearest rock to the distant ridge. A night sequence can trace headlights along a winding road. **Merge photos** combines 2 to 1,000 compatible frames of the same dimensions, either all RAW or all developed images.
+
+<details>
+<summary><strong>HDR, noise reduction, focus stacking, astrophotography and light trails</strong></summary>
+
+| Mode | Result |
+| --- | --- |
+| **HDR** | Combines exposures for detail in bright skies and dark foregrounds. |
+| **Noise reduction** | Averages repeated exposures to reduce random noise. |
+| **Focus stacking** | Brings detail from different focus distances into one photograph. |
+| **Astrophotography** | Aligns stars across frames with optional rejection of extreme values. |
+| **Light trails** | Builds continuous trails from the brightest parts of successive exposures. |
+
+Overlay and difference views reveal alignment errors. Position, rotation, scale, exposure, contrast, warmth and saturation can be fine-tuned per frame. HDR and noise reduction can suppress ghosting. The result can be a native project or a 32-bit floating-point TIFF in linear Rec.2020. Separate layers keep individual frames editable, up to 256 layers and 2 GiB within available memory.
+
+</details>
+
+### AI assistant
+
+A portrait retouch can look right at screen size and lose too much skin texture up close. The assistant pairs the full photograph with synchronised **1:1 details**, compares variants with the original and flags changes in texture, colour and areas outside sRGB. You decide which proposal enters the edit history. Optional local memory keeps preferences and feedback by project or camera.
+
+<details>
+<summary><strong>Visual search, batch edits and portrait retouching</strong></summary>
+
+- **Visual search** finds photographs by description or example within an authorised selection. An optional local model and companion client can narrow a colour proposal to matching frames. Contact sheets bring candidates together for ratings, keywords, albums, stacks and virtual copies.
+- **Batch previews** compare a selection before and after a change. A reference frame can supply just the chosen adjustments. Reusable style cards can adapt to a whole image, a region or one face.
+- **Measurements** include exposure comparisons, RGB histograms, waveform, vectorscope, false colour and ΔE00 colour differences. An authorised client can compare up to eight edit variants against limits for clipping and texture.
+- **Local analysis** maps sharpness, noise, texture, colour, halos, dust and scratches. Selections can isolate a subject, facial features, sky or vegetation. A portrait check compares skin samples before and after the edit. Sampled repair areas and protected regions help preserve fine detail.
+- **Compare repairs** tests up to four source areas with cloning, healing or both in sequence. It checks the full width of the repair and can recommend keeping the original.
+- **Connected tools** include continuous visual review, a magnifier and a virtual pointer for samples, selections and strokes. Direct controls and measurements work without an AI model. The assistant can use a local vision model or an optional external service. Time-limited access connects authorised clients through the local API, CLI or MCP.
+
+</details>
+
+**No extra AI subscription is required.** If your existing AI subscription includes image editing, **Generate and edit** lets you copy the image and instructions to your provider’s app and paste the result back. You can also run AI models locally on your Mac without a subscription or usage credits.
+
+Optional image API requests require your confirmation and may be billed separately by the provider.
+
+<details>
+<summary><strong>Generate and edit · removal, fill, canvas expansion and text to image</strong></summary>
+
+A mask confines a repair to the cable crossing a clear sky. Other options fill a selection, transform the whole photograph, extend the canvas or create an image from text. Up to three variants can be compared at adjustable opacity, with checks for visible seams and changes in grain.
+
+The result can sit on a new masked layer in an existing project. A developed photograph can become a separate layered project or a 16-bit PNG. The built-in manager downloads, verifies and removes six optional model profiles on Apple Silicon with Python 3. LaMa specialises in repairs. SD 1.5, SDXL, SDXL Lightning, FLUX.2 Klein 4B and Z-Image Turbo support local creation up to 4,096 × 4,096 px.
+
+</details>
+
+### A note from Antonio on photography and AI
+
+> For me, photography is a deeply human and personal process. It’s made by people, for people.
+>
+> From the moment I press the shutter to the final adjustment, I make countless small choices. Sometimes a single change seems insignificant. Then I look at the photograph again and see my vision taking shape in the sum of those choices.
+>
+> I also know how much AI can help people who make a living from photography. In commercial and industrial work, letting AI repeat the same correction across hundreds of photographs can save hours.
+>
+> The very step I’d happily leave to AI might be the one you care about most. That’s why I want you to decide whether, when and how to use AI in TrueRenderer.
+>
+> **Antonio, creator of TrueRenderer**
 
 ## Photo management and comparison
 
-The catalogue organises photos by rating, colour label and keyword. Smart albums update automatically, and stacks keep related frames and virtual copies together.
+Ratings, colour labels and keywords bring the strongest frames from a shoot into view. Smart albums update as your choices change. Stacks keep a burst together, and virtual copies let you explore different edits without duplicating the source file.
 
 <a href="assets/readme-grid-panel.jpg"><img src="assets/readme-grid-panel.jpg" width="1000" alt="Four landscapes in a two-by-two grid with Grand Teton – Sunrise selected and its camera settings on the right"></a>
 
 ### Side-by-side and wipe comparisons
 
-Linked views show the same detail in two frames, side by side or across a movable divider.
+Linked zoom keeps the same detail in view across two frames. Side by side, differences in framing stand out. A movable divider reveals subtle changes in focus and colour.
 
 | Side by side | Wipe |
 | --- | --- |
@@ -72,11 +157,34 @@ Linked views show the same detail in two frames, side by side or across a movabl
 
 ## RAW development
 
-The Develop workspace combines white balance, tone curves and lens corrections with noise reduction, sharpening and grain. Compatible RAW files support **Photographic** and **Linear** rendering. Selected adjustments can carry over to a whole series.
+A single white balance correction can carry across an entire shoot. Exposure and crop can stay specific to each frame.
 
-### Preview modes and performance settings
+Compatible RAW files offer **Photographic** and **Linear** rendering. The Develop workspace brings together tone curves, lens corrections, noise reduction, sharpening and grain.
 
-Three preview modes leave export resolution unchanged.
+**Photographic v6** in the Mac preview refines midtones and colour for selected camera settings, including recognised Sony α7 III and Nikon D850 files. Linear rendering remains available for a neutral starting point.
+
+<details>
+<summary><strong>Mac preview · RAW files tested across 89 camera models</strong></summary>
+
+The test set covers 98 original files and 92 recording modes. Compatibility depends on the exact file dimensions, bit depth and compression used by each camera. Other settings on a listed body can produce a different RAW format.
+
+| Camera | RAW | Models in the test set |
+|---|---|---|
+| Canon | CR2 | EOS 1200D, EOS 1300D, EOS 200D, EOS 400D, EOS 60D, EOS 800D |
+| Canon | CR3 | EOS 250D, EOS M50 Mark II, EOS M6 Mark II, EOS R, EOS R100, EOS R5, EOS R50, EOS R7, EOS R8 |
+| Fujifilm | RAF | GFX100S II, GFX50S II, X-A7, X-S20, X-T20, X-T200, X-T5 |
+| Nikon | NEF | 1 S1, D300, D3000, D3100, D3200, D3300, D3400, D3500, D3X, D40, D500, D5100, D6, D60, D7100, D750, D780, D800, D850, D90, Z f, Z fc, Z5II, Z6II, Z6III, Z8 |
+| OM System | ORF | OM-1, OM-3 |
+| Olympus | ORF | E-450, E-510, OM-D E-M10 Mark II, OM-D E-M10 Mark IIIs, PEN E-P7, PEN E-PL10 |
+| Panasonic | RW2 | Lumix G10, Lumix G100 (DC-G100 and DC-G110), Lumix G100D, Lumix G2, Lumix G7, Lumix G9 II, Lumix G90, Lumix GF2, Lumix GF8, Lumix GH5 II, Lumix GM1, Lumix GM1S, Lumix S1 IIE, Lumix S1R II, Lumix S5 IIX |
+| Sony | ARW | FX2, FX30, α1, α380, α560, α58, α6000, α6100, α6700, α7 II, α7 III, α7 V, α7C, α7R, α7R V, α7S III, α900, α99 |
+
+</details>
+
+<details>
+<summary><strong>Preview modes and performance settings</strong></summary>
+
+Preview size is independent of export resolution.
 
 | Preview | Detail |
 | --- | --- |
@@ -88,15 +196,17 @@ Processing, display precision, edit history and preview cache size are configura
 
 <a href="assets/readme-performance.jpg"><img src="assets/readme-performance.jpg" width="510" alt="Performance settings with photo history, display precision and processing controls"></a>
 
+</details>
+
 ## Light and colour adjustments
 
-Sixteen adjustments cover exposure, contrast, colour grading and monochrome conversion. Layer masks can limit each adjustment to part of a photograph.
-
-**Vectorscope** adjustments target a sampled colour and nearby hues on an editable layer. Here, the correction targets the blue sky.
+A sample of the winter sky above Grand Teton sets the starting blue on the **Vectorscope**. A drag shifts that blue towards a new hue. The radius controls how much neighbouring colours change, and the correction stays editable on its own layer.
 
 <a href="assets/readme-vectorscope.jpg"><img src="assets/readme-vectorscope.jpg" width="880" alt="Adjust color showing a sampled sky colour, its target and the radius of the correction on Grand Teton in winter"></a>
 
 ### Light and colour controls
+
+Sixteen adjustments range from precise RGB curves to four-wheel grading and black-and-white mixing. A mask can limit any of them to a single part of the photograph.
 
 <a href="assets/readme-adjustments-overview.jpg"><img src="assets/readme-adjustments-overview.jpg" width="330" alt="The Adjustments palette with search, automatic selection, vectorscope and sixteen layer adjustments"></a>
 
@@ -124,19 +234,38 @@ Sixteen adjustments cover exposure, contrast, colour grading and monochrome conv
 
 </details>
 
+<details>
+<summary><strong>24 quick adjustments and a handwritten signature · Mac build 165 preview</strong></summary>
+
+Each quick adjustment creates an editable layer. Hue and saturation masks, tonal blending and sky selection narrow its reach. The saturation histogram separates muted, medium and vivid colours. A mask can hold the foreground steady as the night sky gains contrast. A handwritten signature has its own colour, size and position.
+
+| Group | Quick adjustments |
+| --- | --- |
+| **Color** | Balance color cast · Pale yellows · Blue haze · Cool highlights · Twilight · Strong colors · Warm light |
+| **Light and sky** | Deep sky · Select sky · Quick development · Compress range · Tone and color · Bright lights |
+| **Night** | Green lights · Night filter · Milky Way · Hot pixels |
+| **Finishing** | Soft glow · Lift lights · Protected whites · Soft contrast · Lifted blacks · Soft vignette · Adaptive sharpening |
+
+</details>
+
+**Photo actions** (Mac preview) · Reusable sequences capture changes to Develop settings and newly added layers in up to 32 steps. A saved `.traction` file repeats the treatment on another photograph. Recorded masks and automatic settings retain their original measurements. One undo reverses the sequence.
+
 ## Selections and masks
 
-Automatic selection isolates subjects and portrait features. Nine selection tools cover shapes, colours and freehand outlines. Saved masks remain editable with a brush or lasso.
+The turquoise overlay follows the snowy ridge. Automatic selection isolates the peak, and a brush or lasso refines the saved mask. Portrait selections can target individual facial features. Nine selection tools cover geometric shapes, colour ranges and freehand outlines.
 
 | Automatic selection · mountain peak | Saved mask · edge refinement |
 | --- | --- |
 | <a href="assets/readme-automatic-selection.jpg"><img src="assets/readme-automatic-selection.jpg" width="440" alt="Guided box and foreground and background strokes around a snowy peak with the selection in turquoise"></a> | <a href="assets/readme-edit-mask.jpg"><img src="assets/readme-edit-mask.jpg" width="440" alt="The saved Summit mask in turquoise with brush, lasso and edge controls"></a> |
 
-### Five mask types and luminance preview
+### Luminance preview
 
-**Luminance masks** isolate a brightness range with soft transitions. The pink overlay shows the selected midtones.
+Histogram masks can target luminance or an individual RGB channel. This luminance mask picks out the midtones in pink. Four handles on the histogram set the brightness range and soften the transition into shadow and snow.
 
 <a href="assets/readme-histogram-mask.jpg"><img src="assets/readme-histogram-mask.jpg" width="880" alt="Four luma handles select midtones in the winter landscape, shown in pink"></a>
+
+<details>
+<summary><strong>Explore five mask controls</strong></summary>
 
 | Tool | Controls |
 | --- | --- |
@@ -146,17 +275,15 @@ Automatic selection isolates subjects and portrait features. Nine selection tool
 | **Luminance mask**<br><br>Isolates a range of brightness values. | <a href="assets/readme-mask-luminance.jpg"><img src="assets/readme-mask-luminance.jpg" width="290" alt="Luminance mask controls"></a> |
 | **Colour mask**<br><br>Targets a sampled range of hue, chroma and luminance. | <a href="assets/readme-mask-color.jpg"><img src="assets/readme-mask-color.jpg" width="290" alt="Colour mask controls"></a> |
 
+</details>
+
 ## Retouching and transformations
 
-Clone and healing brushes repair local details on the current layer or a new one. Pressure-sensitive brushes support pen tablets.
+**Clone** repeats a sampled texture. **Heal** blends it into the colour of its new surroundings. Both work on the current layer or a separate retouching layer, with pressure support for pen tablets.
 
-**Dodge and burn** lightens or darkens specific tones. A black-and-white preview makes shading easier to judge while preserving the colour image.
+### Live brush previews
 
-**Frequency separation** splits tone and texture into independently editable layers. The texture layer can retain colour detail or use luminance alone.
-
-### Try a stroke before painting
-
-Right-click the image with Brush, Clone or Heal active. Drag across the preview to try a stroke. Change the radius, hardness or spacing to see the result without marking your photograph.
+*Mac build 165 preview* · The same striped sample produces two different repairs below. The preview shows how radius, hardness and spacing affect the stroke before it touches the photograph.
 
 | Brush · paint a stroke | Clone · copy texture | Heal · match the background |
 | --- | --- | --- |
@@ -167,7 +294,7 @@ Right-click the image with Brush, Clone or Heal active. Drag across the preview 
 <a href="assets/readme-retouch-overview.jpg"><img src="assets/readme-retouch-overview.jpg" width="330" alt="Tools showing the layer destination, brush tools, warps and nine selection tools"></a>
 
 <details>
-<summary><strong>View all brush, repair, transform and selection panels</strong></summary>
+<summary><strong>Explore 16 navigation, transform, brush and selection panels</strong></summary>
 
 | Tool | Controls |
 | --- | --- |
@@ -177,7 +304,7 @@ Right-click the image with Brush, Clone or Heal active. Drag across the preview 
 | **Eraser**<br><br>Removes pixels with hard or feathered edges. | <a href="assets/readme-eraser-panel.jpg"><img src="assets/readme-eraser-panel.jpg" width="290" alt="Eraser controls"></a> |
 | **Clone**<br><br>Copies texture from a sampled area. | <a href="assets/readme-clone-panel.jpg"><img src="assets/readme-clone-panel.jpg" width="290" alt="Clone brush with three source slots, spacing, alignment and sample preview controls"></a> |
 | **Heal**<br><br>Blends sampled texture into the surrounding colour. | <a href="assets/readme-heal-panel.jpg"><img src="assets/readme-heal-panel.jpg" width="290" alt="Heal controls"></a> |
-| **Quick heal**<br><br>Repairs small blemishes using nearby detail automatically. | <a href="assets/readme-quick-heal-panel.jpg"><img src="assets/readme-quick-heal-panel.jpg" width="290" alt="Quick heal controls"></a> |
+| **Quick heal (Spot)**<br><br>Repairs small blemishes using nearby detail automatically. | <a href="assets/readme-quick-heal-panel.jpg"><img src="assets/readme-quick-heal-panel.jpg" width="290" alt="Quick heal controls"></a> |
 | **Freehand selection**<br><br>Traces irregular outlines with optional feathering. | <a href="assets/readme-freehand-panel.jpg"><img src="assets/readme-freehand-panel.jpg" width="290" alt="Freehand selection controls"></a> |
 | **Polygonal selection**<br><br>Defines straight edges with editable vertices. | <a href="assets/readme-polygon-panel.jpg"><img src="assets/readme-polygon-panel.jpg" width="290" alt="Polygonal selection controls"></a> |
 | **Rectangular selection**<br><br>Isolates rectangular areas with optional soft edges. | <a href="assets/readme-rectangle-panel.jpg"><img src="assets/readme-rectangle-panel.jpg" width="290" alt="Rectangular selection controls"></a> |
@@ -190,7 +317,11 @@ Right-click the image with Brush, Clone or Heal active. Drag across the preview 
 
 </details>
 
-### Retouching panels
+### Tone and texture
+
+**Dodge and burn** shapes light and shadow with a brush. A temporary black-and-white view makes the shading easier to judge.
+
+**Frequency separation** puts tone and texture on separate layers. In a portrait, that means skin tone can change while fine detail stays intact. The texture layer can retain colour detail or use luminance alone.
 
 | Dodge and burn | Frequency separation | Tone and texture layers |
 | --- | --- | --- |
@@ -198,7 +329,7 @@ Right-click the image with Brush, Clone or Heal active. Drag across the preview 
 
 ### Liquify and Mesh Warp
 
-Liquify reshapes contours with a brush while keeping protected areas intact. An editable grid controls local distortions, with a 1:1 preview of the original and warped image.
+Liquify reshapes contours with a brush while protected areas stay in place. Mesh Warp uses an editable grid for broader changes, with a 1:1 comparison against the original.
 
 | Liquify | Mesh Warp |
 | --- | --- |
@@ -208,9 +339,9 @@ Liquify reshapes contours with a brush while keeping protected areas intact. An 
 
 <a href="assets/readme-alps.jpg"><img src="assets/readme-alps.jpg" width="1000" alt="The Alpi mountain illustration with editable text and an isolated group in a 20-layer project"></a>
 
-*The Alpi project combines a sunset, vector shapes and editable text in 20 layers.*
+*Alpi combines a sunset, vector shapes and editable type in 20 layers. The title, altitude and colour treatment can each change independently.*
 
-Layers support opacity, tonal fades and separate blending for shadows and highlights. Masks can combine painted areas, gradients, brightness ranges and colours.
+Layer opacity and tonal fades let a second image blend into the shadows while the highlights of the first stay visible. Masks combine painted areas, gradients, brightness ranges and colours.
 
 ### Layer controls and native project files
 
@@ -222,15 +353,24 @@ Layers support opacity, tonal fades and separate blending for shadows and highli
 - **Saved channels** store selections and support spot plate previews for print.
 - **Native projects** (`.truerenderer`) preserve editable settings, selections, masks and frequency bands. The advanced format can embed RAW originals.
 
+<details>
+<summary><strong>Canvas, layer and filter tools</strong></summary>
+
+A new canvas can hold empty transparent layers and imported images. The layer stack controls order, visibility, opacity and blending. A duplicate keeps one layer’s settings, while a copy of the visible composite captures the combined result.
+
+A selection can become a layer mask. Copying or cutting the selected pixels puts them on a separate layer. Editable blur softens detail on a chosen layer. Multiscale noise reduction treats luminance and colour noise independently.
+
+</details>
+
 ## Film development
 
-TrueRenderer imports TIFF batches from [TrueNegative for Mac](https://github.com/antoniodicoratoinfodev/TrueNegative-releases) with each frame’s orientation, film base, white balance and development settings. Negative conversion supports automatic colour analysis, manual RGB ranges and linear density.
+Two negatives on the same strip can need very different colour corrections. On Mac, TrueRenderer imports TIFF batches from [TrueNegative](https://github.com/antoniodicoratoinfodev/TrueNegative-releases) with each frame’s orientation, film base, white balance and development settings. Colour conversion offers automatic analysis, manual RGB ranges and linear density. In the Mac preview, the combined plan includes launching TrueNegative from the catalogue and sending masters directly back to TrueRenderer.
 
 ## Import and export
 
-JPEG, PNG and TIFF exports support custom dimensions and colour profiles. Compatible RAW files also support DNG mosaic export.
+Soft proofing previews the destination profile on screen. JPEG, PNG and TIFF exports support custom dimensions and colour profiles. Compatible RAW files also support DNG mosaic export.
 
-### Export panel
+**Mac preview** · Web, Smartphone and Social presets produce sRGB JPEGs with long edges of up to 2,048, 1,600 and 1,350 px respectively. A vertical 4:5 crop fits a 1,080 × 1,350 post. These copies omit camera and GPS metadata.
 
 <a href="assets/readme-export-panel.jpg"><img src="assets/readme-export-panel.jpg" width="290" alt="JPEG export settings for Grand Teton – Sunrise with quality, colour profile and output size"></a>
 
@@ -244,15 +384,17 @@ Some effects may flatten, and blending or colours can change in other apps. The 
 
 ## Workspace themes
 
-Six themes, four tab styles and colour or monochrome icons customise the workspace. The cover shows Standard. The other five themes appear below.
+Floating tools and saved layouts keep the controls you use most within reach. In the **Mac preview**, each edge can hide independently, including the top bars and filmstrip. Individual Develop sections switch off and back on with their settings intact.
 
-### Alternative themes
+Six themes, four tab styles and colour or monochrome icons customise the workspace. The cover shows Standard. The other five themes appear below.
 
 <table>
 <tr><td align="center"><a href="assets/readme-theme-black.jpg"><img src="assets/readme-theme-black.jpg" width="420" alt="Grand Teton – Sunrise in the Black theme"></a><br><strong>Black</strong></td><td align="center"><a href="assets/readme-theme-black-soft.jpg"><img src="assets/readme-theme-black-soft.jpg" width="420" alt="Grand Teton – Sunrise in the Soft black theme"></a><br><strong>Soft black</strong></td></tr>
 <tr><td align="center"><a href="assets/readme-theme-neutral-gray.jpg"><img src="assets/readme-theme-neutral-gray.jpg" width="420" alt="Grand Teton – Sunrise in the Neutral gray theme"></a><br><strong>Neutral gray</strong></td><td align="center"><a href="assets/readme-theme-white-80.jpg"><img src="assets/readme-theme-white-80.jpg" width="420" alt="Grand Teton – Sunrise in the White 80% theme"></a><br><strong>White 80%</strong></td></tr>
 <tr><td align="center" colspan="2"><a href="assets/readme-theme-white.jpg"><img src="assets/readme-theme-white.jpg" width="420" alt="Grand Teton – Sunrise in the White theme"></a><br><strong>White</strong></td></tr>
 </table>
+
+<p align="center"><strong><a href="#downloads">Download TrueRenderer for Mac or Windows</a></strong> · <a href="mailto:truerenderer@gmail.com?subject=TrueRenderer%20beta%20access">Request beta access</a></p>
 
 ## Rights and credits
 
