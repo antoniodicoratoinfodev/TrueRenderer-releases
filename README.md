@@ -17,7 +17,7 @@
 | Platform | Download | Version |
 |---|---|---|
 | **macOS · Apple Silicon** | **[Download for Mac — Installer PKG · 94 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-macos.20261222/TrueRenderer-0.3.1.0.181-macos-arm64.pkg)** | 0.3.1.0.181 · Beta |
-| **Windows · x64** | **[Download for Windows — Installer EXE · 25 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-windows.20261204/TrueRenderer-0.2.9.6.138-Setup-x64.exe)** | 0.2.9.6.138 · Beta |
+| **Windows · x64** | **[Download for Windows — Installer EXE · 33 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-windows.20261222/TrueRenderer-0.3.1.0.181-Setup-x64.exe)** | 0.3.1.0.181 · Beta |
 
 <!-- macos-download:end -->
 
@@ -26,16 +26,16 @@
 - **Mac** · Apple Silicon, macOS 13 or later. The PKG is unsigned. The app is ad-hoc signed and has no Apple notarization.
 - **Windows** · Windows 10 or 11 x64. The EXE installer is unsigned.
 
-**Version differences** · The screenshots show Mac builds 164 and 165. The [Mac beta](#mac-beta) is now 0.3.1.0.181. Windows build 138 predates per-frame film development, editable text and shapes, and PSD/PSB exchange.
+The screenshots show Mac builds 164 and 165. The current beta is 0.3.1.0.181 on both macOS and Windows.
 
 <details>
 <summary><strong>Updates, release notes and checksums</strong></summary>
 
 For updates, quit TrueRenderer and back up your catalogue and projects before installing.
 
-[Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.3.1.0.181-macos.20261222) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.2.9.6.138-windows.20261204)
+[Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.3.1.0.181-macos.20261222) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.3.1.0.181-windows.20261222)
 
-[Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-macos.20261222/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.2.9.6.138-windows.20261204/TrueRenderer-0.2.9.6.138-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
+[Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-macos.20261222/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-windows.20261222/TrueRenderer-0.3.1.0.181-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
 
 </details>
 
