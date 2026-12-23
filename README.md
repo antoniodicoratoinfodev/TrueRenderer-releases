@@ -26,7 +26,7 @@
 - **Mac** · Apple Silicon, macOS 13 or later. The PKG is unsigned. The app is ad-hoc signed and has no Apple notarization.
 - **Windows** · Windows 10 or 11 x64. The EXE installer is unsigned.
 
-The screenshots show Mac builds 164 and 165. The current beta is 0.3.1.0.181 on both macOS and Windows.
+*Screenshots show earlier Mac betas.*
 
 <details>
 <summary><strong>Updates, release notes and checksums</strong></summary>
@@ -54,9 +54,9 @@ For updates, quit TrueRenderer and back up your catalogue and projects before in
 
 ## Mac beta
 
-*TrueRenderer 0.3.1.0.181 for Apple Silicon.*
+*One look across a series, several exposures in a single frame, and an AI assistant when you want a second opinion.*
 
-[Match colour](#colour-across-a-series) · [Merge photos](#merge-photos) · [AI assistant](#ai-assistant) · [RAW camera coverage](#raw-development)
+[Match colour](#colour-across-a-series) · [Merge photos](#merge-photos) · [AI assistant](#ai-assistant) · [RAW development](#raw-development)
 
 ### Colour across a series
 
@@ -67,16 +67,16 @@ One sunset can set the palette for a whole collection. **Match colour** can extr
 <details>
 <summary><strong>Colour samples, palettes and LUTs</strong></summary>
 
-- **Selective matching** compares regions or links up to six colour pairs. Shadows, midtones and highlights have independent controls, with protection for skin tones, neutrals and up to six chosen hues.
+- **Selective matching** lets you bring two skies closer in colour while protecting skin tones, neutrals and hand-picked hues. Pairs of colour samples guide the match, with separate control over shadows, midtones and highlights.
 - **Extract look** estimates a grade from the reference alone. A locked look repeats the same transformation across photographs. A movable divider reveals the change.
-- **Palettes** show HEX, RGB and OKLCH values. Collections hold up to 12 hand-picked colours from different photographs and export to ASE, SVG, CSV or CSS.
-- **3D LUT export** supports sRGB `.cube` at 17³, 33³ or 65³ and Hald 8 as a 16-bit PNG. Native projects read `.cube` grids up to 33³.
+- **Palettes** bring favourite colours from different photographs together in a collection you can share with a designer.
+- **3D LUT export** saves a colour treatment for use in other projects.
 
 </details>
 
 ### Merge photos
 
-A landscape can hold detail from the nearest rock to the distant ridge. A night sequence can trace headlights along a winding road. **Merge photos** combines 2 to 1,000 compatible frames of the same dimensions, either all RAW or all developed images.
+A landscape can hold detail from the nearest rock to the distant ridge. A night sequence can trace headlights along a winding road. **Merge photos** brings a sequence of RAW files or developed photographs together in a single image.
 
 <details>
 <summary><strong>HDR, noise reduction, focus stacking, astrophotography and light trails</strong></summary>
@@ -86,10 +86,10 @@ A landscape can hold detail from the nearest rock to the distant ridge. A night 
 | **HDR** | Combines exposures for detail in bright skies and dark foregrounds. |
 | **Noise reduction** | Averages repeated exposures to reduce random noise. |
 | **Focus stacking** | Brings detail from different focus distances into one photograph. |
-| **Astrophotography** | Aligns stars across frames with optional rejection of extreme values. |
+| **Astrophotography** | Aligns stars across exposures to bring out faint detail in the night sky. |
 | **Light trails** | Builds continuous trails from the brightest parts of successive exposures. |
 
-Overlay and difference views reveal alignment errors. Position, rotation, scale, exposure, contrast, warmth and saturation can be fine-tuned per frame. HDR and noise reduction can suppress ghosting. The result can be a native project or a 32-bit floating-point TIFF in linear Rec.2020. Separate layers keep individual frames editable, up to 256 layers and 2 GiB within available memory.
+Overlay and difference views make it easier to spot a misaligned frame. Each exposure can have its own framing, light and colour. Ghost reduction helps keep moving subjects from appearing twice. You can revisit each frame in a layered project or export the finished photograph as a TIFF.
 
 </details>
 
@@ -100,12 +100,12 @@ A portrait retouch can look right at screen size and lose too much skin texture 
 <details>
 <summary><strong>Visual search, batch edits and portrait retouching</strong></summary>
 
-- **Visual search** finds photographs by description or example within an authorised selection. An optional local model and companion client can narrow a colour proposal to matching frames. Contact sheets bring candidates together for ratings, keywords, albums, stacks and virtual copies.
+- **Visual search** finds photographs by description or example within the selection you choose. A contact sheet brings the matches together for rating, grouping and comparing alternate edits.
 - **Batch previews** compare a selection before and after a change. A reference frame can supply just the chosen adjustments. Reusable style cards can adapt to a whole image, a region or one face.
-- **Measurements** include exposure comparisons, RGB histograms, waveform, vectorscope, false colour and ΔE00 colour differences. An authorised client can compare up to eight edit variants against limits for clipping and texture.
+- **Measurements** reveal where highlights lose detail, skin tones shift or texture softens between edits. Histograms, waveform, vectorscope and false colour help you judge the differences.
 - **Local analysis** maps sharpness, noise, texture, colour, halos, dust and scratches. Selections can isolate a subject, facial features, sky or vegetation. A portrait check compares skin samples before and after the edit. Sampled repair areas and protected regions help preserve fine detail.
-- **Compare repairs** tests up to four source areas with cloning, healing or both in sequence. It checks the full width of the repair and can recommend keeping the original.
-- **Connected tools** include continuous visual review, a magnifier and a virtual pointer for samples, selections and strokes. Direct controls and measurements work without an AI model. The assistant can use a local vision model or an optional external service. Time-limited access connects authorised clients through the local API, CLI or MCP.
+- **Compare repairs** shows how a repair looks with different samples, using cloning, healing or a combination of both. The assistant can also recommend keeping the original.
+- **Connected tools** let an authorised assistant follow an edit, point to a detail and inspect it under magnification. You choose how long access lasts. The controls and measurements also work without an AI model.
 
 </details>
 
@@ -116,9 +116,9 @@ Optional image API requests require your confirmation and may be billed separate
 <details>
 <summary><strong>Generate and edit · removal, fill, canvas expansion and text to image</strong></summary>
 
-A mask confines a repair to the cable crossing a clear sky. Other options fill a selection, transform the whole photograph, extend the canvas or create an image from text. Up to three variants can be compared at adjustable opacity, with checks for visible seams and changes in grain.
+A mask confines a repair to the cable crossing a clear sky. Other options fill a selection, transform the whole photograph, extend the canvas or create an image from text. Adjustable opacity helps you compare variations and spot seams or changes in grain.
 
-The result can sit on a new masked layer in an existing project. A developed photograph can become a separate layered project or a 16-bit PNG. The built-in manager downloads, verifies and removes six optional model profiles on Apple Silicon with Python 3. LaMa specialises in repairs. SD 1.5, SDXL, SDXL Lightning, FLUX.2 Klein 4B and Z-Image Turbo support local creation up to 4,096 × 4,096 px.
+A repair can live on its own masked layer, ready for another pass. You can also keep a separate layered project or export a PNG. The built-in model manager lets you choose which tools to download for local repairs and image creation.
 
 </details>
 
@@ -157,42 +157,14 @@ Linked zoom keeps the same detail in view across two frames. Side by side, diffe
 
 ## RAW development
 
-A single white balance correction can carry across an entire shoot. Exposure and crop can stay specific to each frame.
+At sunrise, the peaks catch the first light while the valley is still in shade. A gentle tone curve reveals the folds of the hillside and keeps the snow bright. White balance sets how much of that early warmth comes through.
 
-Compatible RAW files offer **Photographic** and **Linear** rendering. The Develop workspace brings together tone curves, lens corrections, noise reduction, sharpening and grain.
-
-**Photographic v6** in the Mac beta refines midtones and colour for selected camera settings, including recognised Sony α7 III and Nikon D850 files. Linear rendering remains available for a neutral starting point.
+In **Develop**, the same white balance can carry across a series while each frame keeps its own exposure and crop. Lens corrections, noise reduction, sharpening and grain give you control over the final details.
 
 <details>
-<summary><strong>Mac beta · RAW files tested across 89 camera models</strong></summary>
+<summary><strong>From the whole shoot to the finest detail</strong></summary>
 
-The test set covers 98 original files and 92 recording modes. Compatibility depends on the exact file dimensions, bit depth and compression used by each camera. Other settings on a listed body can produce a different RAW format.
-
-| Camera | RAW | Models in the test set |
-|---|---|---|
-| Canon | CR2 | EOS 1200D, EOS 1300D, EOS 200D, EOS 400D, EOS 60D, EOS 800D |
-| Canon | CR3 | EOS 250D, EOS M50 Mark II, EOS M6 Mark II, EOS R, EOS R100, EOS R5, EOS R50, EOS R7, EOS R8 |
-| Fujifilm | RAF | GFX100S II, GFX50S II, X-A7, X-S20, X-T20, X-T200, X-T5 |
-| Nikon | NEF | 1 S1, D300, D3000, D3100, D3200, D3300, D3400, D3500, D3X, D40, D500, D5100, D6, D60, D7100, D750, D780, D800, D850, D90, Z f, Z fc, Z5II, Z6II, Z6III, Z8 |
-| OM System | ORF | OM-1, OM-3 |
-| Olympus | ORF | E-450, E-510, OM-D E-M10 Mark II, OM-D E-M10 Mark IIIs, PEN E-P7, PEN E-PL10 |
-| Panasonic | RW2 | Lumix G10, Lumix G100 (DC-G100 and DC-G110), Lumix G100D, Lumix G2, Lumix G7, Lumix G9 II, Lumix G90, Lumix GF2, Lumix GF8, Lumix GH5 II, Lumix GM1, Lumix GM1S, Lumix S1 IIE, Lumix S1R II, Lumix S5 IIX |
-| Sony | ARW | FX2, FX30, α1, α380, α560, α58, α6000, α6100, α6700, α7 II, α7 III, α7 V, α7C, α7R, α7R V, α7S III, α900, α99 |
-
-</details>
-
-<details>
-<summary><strong>Preview modes and performance settings</strong></summary>
-
-Preview size is independent of export resolution.
-
-| Preview | Detail |
-| --- | --- |
-| **Embedded** | The camera’s JPEG, when available. Sensor white balance is unavailable. |
-| **Standard** | Up to 2,048 pixels on the long edge for browsing and editing. |
-| **Full** | Native resolution for checking focus, grain and fine repairs, even on a single frame. |
-
-Processing, display precision, edit history and preview cache size are configurable.
+Lightweight previews make it easy to browse a shoot. At full resolution, you can check focus on an eyelash, judge the grain in a shadow or inspect the edge of a repair. Preview size leaves the final export resolution unchanged.
 
 <a href="assets/readme-performance.jpg"><img src="assets/readme-performance.jpg" width="510" alt="Performance settings with photo history, display precision and processing controls"></a>
 
@@ -200,7 +172,7 @@ Processing, display precision, edit history and preview cache size are configura
 
 ## Light and colour adjustments
 
-A sample of the winter sky above Grand Teton sets the starting blue on the **Vectorscope**. A drag shifts that blue towards a new hue. The radius controls how much neighbouring colours change, and the correction stays editable on its own layer.
+The **Vectorscope** lets you shift the blue of the winter sky above Grand Teton while keeping the snow neutral. A narrow adjustment picks out one shade of blue. A wider one brings neighbouring hues along. The change stays editable on its own layer.
 
 <a href="assets/readme-vectorscope.jpg"><img src="assets/readme-vectorscope.jpg" width="880" alt="Adjust color showing a sampled sky colour, its target and the radius of the correction on Grand Teton in winter"></a>
 
@@ -248,7 +220,7 @@ Each quick adjustment creates an editable layer. Hue and saturation masks, tonal
 
 </details>
 
-**Photo actions** (Mac beta) · Reusable sequences capture changes to Develop settings and newly added layers in up to 32 steps. A saved `.traction` file repeats the treatment on another photograph. Recorded masks and automatic settings retain their original measurements. One undo reverses the sequence.
+**Photo actions** (Mac beta) · A favourite sequence of Develop adjustments and new layers can become a reusable treatment for the next shoot. One undo reverses the whole sequence.
 
 ## Selections and masks
 
@@ -283,7 +255,7 @@ Histogram masks can target luminance or an individual RGB channel. This luminanc
 
 ### Live brush previews
 
-*Mac build 165 screenshot* · The same striped sample produces two different repairs below. The preview shows how radius, hardness and spacing affect the stroke before it touches the photograph.
+The same striped sample produces two different repairs below. The preview shows how radius, hardness and spacing affect the stroke before it touches the photograph.
 
 | Brush · paint a stroke | Clone · copy texture | Heal · match the background |
 | --- | --- | --- |
@@ -368,17 +340,17 @@ Two negatives on the same strip can need very different colour corrections. On M
 
 ## Import and export
 
-Soft proofing previews the destination profile on screen. JPEG, PNG and TIFF exports support custom dimensions and colour profiles. Compatible RAW files also support DNG mosaic export.
+**Soft proofing** gives you a preview of how colours will look in print. JPEG, PNG and TIFF exports let you tailor size and colour to each delivery. DNG export is also available for supported RAW files.
 
-**Mac beta** · Web, Smartphone and Social presets produce sRGB JPEGs with long edges of up to 2,048, 1,600 and 1,350 px respectively. A vertical 4:5 crop fits a 1,080 × 1,350 post. These copies omit camera and GPS metadata.
+**Mac beta** · Web, Smartphone and Social presets create JPEGs sized for sharing, with camera details and GPS location left out. A vertical crop gives a portrait room to fill a phone screen.
 
 <a href="assets/readme-export-panel.jpg"><img src="assets/readme-export-panel.jpg" width="290" alt="JPEG export settings for Grand Teton – Sunrise with quality, colour profile and output size"></a>
 
 ### PSD and PSB
 
-**Import** supports files up to 256 MiB. TrueRenderer can reconstruct compatible layers, groups, text, shapes and objects, or open the saved composite as a single image.
+**Import** keeps supported layers, groups, text, shapes and objects editable. A magazine cover can gain a new headline or a different crop without rebuilding the layout. You can also open the finished composition as one image.
 
-**Layered export** supports 8- and 16-bit RGB, 32-bit floating-point RGB in linear Rec.2020 and compatible 8- or 16-bit CMYK projects with their separations and profile.
+**Layered export** keeps supported elements editable for the next round of revisions, with RGB options for screen and CMYK for print.
 
 Some effects may flatten, and blending or colours can change in other apps. The native project preserves the editable original. Attachments may include hidden layers and metadata.
 
