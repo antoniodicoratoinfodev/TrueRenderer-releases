@@ -162,6 +162,23 @@ At sunrise, the peaks catch the first light while the valley is still in shade. 
 In **Develop**, the same white balance can carry across a series while each frame keeps its own exposure and crop. Lens corrections, noise reduction, sharpening and grain give you control over the final details.
 
 <details>
+<summary><strong>RAW support for 89 camera models · Mac beta</strong></summary>
+
+| Brand | Camera models |
+| --- | --- |
+| **Canon** | EOS 1200D, EOS 1300D, EOS 200D, EOS 400D, EOS 60D, EOS 800D, EOS 250D, EOS M50 Mark II, EOS M6 Mark II, EOS R, EOS R100, EOS R5, EOS R50, EOS R7, EOS R8 |
+| **Fujifilm** | GFX100S II, GFX50S II, X-A7, X-S20, X-T20, X-T200, X-T5 |
+| **Nikon** | 1 S1, D300, D3000, D3100, D3200, D3300, D3400, D3500, D3X, D40, D500, D5100, D6, D60, D7100, D750, D780, D800, D850, D90, Z f, Z fc, Z5II, Z6II, Z6III, Z8 |
+| **OM System** | OM-1, OM-3 |
+| **Olympus** | E-450, E-510, OM-D E-M10 Mark II, OM-D E-M10 Mark IIIs, PEN E-P7, PEN E-PL10 |
+| **Panasonic** | Lumix G10, Lumix G100 (DC-G100 and DC-G110), Lumix G100D, Lumix G2, Lumix G7, Lumix G9 II, Lumix G90, Lumix GF2, Lumix GF8, Lumix GH5 II, Lumix GM1, Lumix GM1S, Lumix S1 IIE, Lumix S1R II, Lumix S5 IIX |
+| **Sony** | FX2, FX30, α1, α380, α560, α58, α6000, α6100, α6700, α7 II, α7 III, α7 V, α7C, α7R, α7R V, α7S III, α900, α99 |
+
+*RAW support varies by recording mode, even on the same camera.*
+
+</details>
+
+<details>
 <summary><strong>From the whole shoot to the finest detail</strong></summary>
 
 Lightweight previews make it easy to browse a shoot. At full resolution, you can check focus on an eyelash, judge the grain in a shadow or inspect the edge of a repair. Preview size leaves the final export resolution unchanged.
