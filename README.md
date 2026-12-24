@@ -28,16 +28,13 @@
 
 *Screenshots show earlier Mac betas.*
 
-<details>
-<summary><strong>Updates, release notes and checksums</strong></summary>
+### Updates, release notes and checksums
 
 For updates, quit TrueRenderer and back up your catalogue and projects before installing.
 
 [Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.3.1.0.181-macos.20261222) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.3.1.0.181-windows.20261222)
 
 [Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-macos.20261222/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-windows.20261222/TrueRenderer-0.3.1.0.181-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
-
-</details>
 
 ## Key features
 
@@ -64,22 +61,16 @@ One sunset can set the palette for a whole collection. **Match colour** can extr
 
 **Check series** previews which photographs would change, which already fit and which need individual attention. A reusable style card can carry a global colour layer between TrueRenderer and TrueNegative. Each frame can retain its own light.
 
-<details>
-<summary><strong>Colour samples, palettes and LUTs</strong></summary>
+#### Colour samples, palettes and LUTs
 
 - **Selective matching** lets you bring two skies closer in colour while protecting skin tones, neutrals and hand-picked hues. Pairs of colour samples guide the match, with separate control over shadows, midtones and highlights.
 - **Extract look** estimates a grade from the reference alone. A locked look repeats the same transformation across photographs. A movable divider reveals the change.
 - **Palettes** bring favourite colours from different photographs together in a collection you can share with a designer.
 - **3D LUT export** saves a colour treatment for use in other projects.
 
-</details>
-
 ### Merge photos
 
 A landscape can hold detail from the nearest rock to the distant ridge. A night sequence can trace headlights along a winding road. **Merge photos** brings a sequence of RAW files or developed photographs together in a single image.
-
-<details>
-<summary><strong>HDR, noise reduction, focus stacking, astrophotography and light trails</strong></summary>
 
 | Mode | Result |
 | --- | --- |
@@ -91,14 +82,9 @@ A landscape can hold detail from the nearest rock to the distant ridge. A night 
 
 Overlay and difference views make it easier to spot a misaligned frame. Each exposure can have its own framing, light and colour. Ghost reduction helps keep moving subjects from appearing twice. You can revisit each frame in a layered project or export the finished photograph as a TIFF.
 
-</details>
-
 ### AI assistant
 
 A portrait retouch can look right at screen size and lose too much skin texture up close. The assistant pairs the full photograph with synchronised **1:1 details**, compares variants with the original and flags changes in texture, colour and areas outside sRGB. You decide which proposal enters the edit history. Optional local memory keeps preferences and feedback by project or camera.
-
-<details>
-<summary><strong>Visual search, batch edits and portrait retouching</strong></summary>
 
 - **Visual search** finds photographs by description or example within the selection you choose. A contact sheet brings the matches together for rating, grouping and comparing alternate edits.
 - **Batch previews** compare a selection before and after a change. A reference frame can supply just the chosen adjustments. Reusable style cards can adapt to a whole image, a region or one face.
@@ -107,20 +93,15 @@ A portrait retouch can look right at screen size and lose too much skin texture 
 - **Compare repairs** shows how a repair looks with different samples, using cloning, healing or a combination of both. The assistant can also recommend keeping the original.
 - **Connected tools** let an authorised assistant follow an edit, point to a detail and inspect it under magnification. You choose how long access lasts. The controls and measurements also work without an AI model.
 
-</details>
-
 **No extra AI subscription is required.** If your existing AI subscription includes image editing, **Generate and edit** lets you copy the image and instructions to your provider’s app and paste the result back. You can also run AI models locally on your Mac without a subscription or usage credits.
 
 Optional image API requests require your confirmation and may be billed separately by the provider.
 
-<details>
-<summary><strong>Generate and edit · removal, fill, canvas expansion and text to image</strong></summary>
+#### Generate and edit
 
 A mask confines a repair to the cable crossing a clear sky. Other options fill a selection, transform the whole photograph, extend the canvas or create an image from text. Adjustable opacity helps you compare variations and spot seams or changes in grain.
 
 A repair can live on its own masked layer, ready for another pass. You can also keep a separate layered project or export a PNG. The built-in model manager lets you choose which tools to download for local repairs and image creation.
-
-</details>
 
 ### A note from Antonio on photography and AI
 
@@ -161,8 +142,7 @@ At sunrise, the peaks catch the first light while the valley is still in shade. 
 
 In **Develop**, the same white balance can carry across a series while each frame keeps its own exposure and crop. Lens corrections, noise reduction, sharpening and grain give you control over the final details.
 
-<details>
-<summary><strong>RAW support for 89 camera models · Mac beta</strong></summary>
+### RAW support for 89 camera models · Mac beta
 
 | Brand | Camera models |
 | --- | --- |
@@ -176,16 +156,11 @@ In **Develop**, the same white balance can carry across a series while each fram
 
 *RAW support varies by recording mode, even on the same camera.*
 
-</details>
-
-<details>
-<summary><strong>From the whole shoot to the finest detail</strong></summary>
+### From the whole shoot to the finest detail
 
 Lightweight previews make it easy to browse a shoot. At full resolution, you can check focus on an eyelash, judge the grain in a shadow or inspect the edge of a repair. Preview size leaves the final export resolution unchanged.
 
 <a href="assets/readme-performance.jpg"><img src="assets/readme-performance.jpg" width="510" alt="Performance settings with photo history, display precision and processing controls"></a>
-
-</details>
 
 ## Light and colour adjustments
 
@@ -198,9 +173,6 @@ The **Vectorscope** lets you shift the blue of the winter sky above Grand Teton 
 Sixteen adjustments range from precise RGB curves to four-wheel grading and black-and-white mixing. A mask can limit any of them to a single part of the photograph.
 
 <a href="assets/readme-adjustments-overview.jpg"><img src="assets/readme-adjustments-overview.jpg" width="330" alt="The Adjustments palette with search, automatic selection, vectorscope and sixteen layer adjustments"></a>
-
-<details>
-<summary><strong>View all 16 adjustment panels</strong></summary>
 
 | Tool | Controls |
 | --- | --- |
@@ -221,10 +193,7 @@ Sixteen adjustments range from precise RGB curves to four-wheel grading and blac
 | **Luminance curve**<br><br>Changes contrast while preserving colour differences. | <a href="assets/readme-luminance-curve-panel.jpg"><img src="assets/readme-luminance-curve-panel.jpg" width="290" alt="Luminance curve controls"></a> |
 | **Parametric curves**<br><br>Shapes four adjustable tonal zones in luminance or RGB. | <a href="assets/readme-parametric-curve-panel.jpg"><img src="assets/readme-parametric-curve-panel.jpg" width="290" alt="Parametric curves controls"></a> |
 
-</details>
-
-<details>
-<summary><strong>24 quick adjustments and a handwritten signature · Mac beta</strong></summary>
+### 24 quick adjustments and a handwritten signature · Mac beta
 
 Each quick adjustment creates an editable layer. Hue and saturation masks, tonal blending and sky selection narrow its reach. The saturation histogram separates muted, medium and vivid colours. A mask can hold the foreground steady as the night sky gains contrast. A handwritten signature has its own colour, size and position.
 
@@ -234,8 +203,6 @@ Each quick adjustment creates an editable layer. Hue and saturation masks, tonal
 | **Light and sky** | Deep sky · Select sky · Quick development · Compress range · Tone and color · Bright lights |
 | **Night** | Green lights · Night filter · Milky Way · Hot pixels |
 | **Finishing** | Soft glow · Lift lights · Protected whites · Soft contrast · Lifted blacks · Soft vignette · Adaptive sharpening |
-
-</details>
 
 **Photo actions** (Mac beta) · A favourite sequence of Develop adjustments and new layers can become a reusable treatment for the next shoot. One undo reverses the whole sequence.
 
@@ -253,8 +220,7 @@ Histogram masks can target luminance or an individual RGB channel. This luminanc
 
 <a href="assets/readme-histogram-mask.jpg"><img src="assets/readme-histogram-mask.jpg" width="880" alt="Four luma handles select midtones in the winter landscape, shown in pink"></a>
 
-<details>
-<summary><strong>Explore five mask controls</strong></summary>
+### Mask tools
 
 | Tool | Controls |
 | --- | --- |
@@ -263,8 +229,6 @@ Histogram masks can target luminance or an individual RGB channel. This luminanc
 | **Radial mask**<br><br>Targets the inside or outside of a soft ellipse. | <a href="assets/readme-mask-radial.jpg"><img src="assets/readme-mask-radial.jpg" width="290" alt="Radial mask controls"></a> |
 | **Luminance mask**<br><br>Isolates a range of brightness values. | <a href="assets/readme-mask-luminance.jpg"><img src="assets/readme-mask-luminance.jpg" width="290" alt="Luminance mask controls"></a> |
 | **Colour mask**<br><br>Targets a sampled range of hue, chroma and luminance. | <a href="assets/readme-mask-color.jpg"><img src="assets/readme-mask-color.jpg" width="290" alt="Colour mask controls"></a> |
-
-</details>
 
 ## Retouching and transformations
 
@@ -281,9 +245,6 @@ The same striped sample produces two different repairs below. The preview shows 
 ### Brushes, repairs, transforms and selections
 
 <a href="assets/readme-retouch-overview.jpg"><img src="assets/readme-retouch-overview.jpg" width="330" alt="Tools showing the layer destination, brush tools, warps and nine selection tools"></a>
-
-<details>
-<summary><strong>Explore 16 navigation, transform, brush and selection panels</strong></summary>
 
 | Tool | Controls |
 | --- | --- |
@@ -303,8 +264,6 @@ The same striped sample produces two different repairs below. The preview shows 
 | **Object selection**<br><br>Isolates a subject or its background. | <a href="assets/readme-object-panel.jpg"><img src="assets/readme-object-panel.jpg" width="290" alt="Object selection controls"></a> |
 | **Quick selection**<br><br>Expands a painted selection towards nearby edges. | <a href="assets/readme-quick-selection-panel.jpg"><img src="assets/readme-quick-selection-panel.jpg" width="290" alt="Quick selection controls"></a> |
 | **Magic wand**<br><br>Selects matching colours locally or across the image. | <a href="assets/readme-wand-panel.jpg"><img src="assets/readme-wand-panel.jpg" width="290" alt="Magic wand controls"></a> |
-
-</details>
 
 ### Tone and texture
 
@@ -342,14 +301,11 @@ Layer opacity and tonal fades let a second image blend into the shadows while th
 - **Saved channels** store selections and support spot plate previews for print.
 - **Native projects** (`.truerenderer`) preserve editable settings, selections, masks and frequency bands. The advanced format can embed RAW originals.
 
-<details>
-<summary><strong>Canvas, layer and filter tools</strong></summary>
+### Canvas, layer and filter tools
 
 A new canvas can hold empty transparent layers and imported images. The layer stack controls order, visibility, opacity and blending. A duplicate keeps one layer’s settings, while a copy of the visible composite captures the combined result.
 
 A selection can become a layer mask. Copying or cutting the selected pixels puts them on a separate layer. Editable blur softens detail on a chosen layer. Multiscale noise reduction treats luminance and colour noise independently.
-
-</details>
 
 ## Film development
 
