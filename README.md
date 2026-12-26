@@ -44,6 +44,7 @@ For updates, quit TrueRenderer and back up your catalogue and projects before in
 | [RAW development](#raw-development) | Give a series a consistent look while keeping each frame editable. |
 | [Light and colour](#light-and-colour-adjustments) | Shift the blue of a sky or shape the contrast of a monochrome print. |
 | [Selections and masks](#selections-and-masks) | Isolate a face, a mountain skyline or a narrow band of midtones. |
+| [AI tools for Mac](#ai-assistant) | Find similar photos, compare edits and fill a selection on a new layer. |
 | [Retouching](#retouching-and-transformations) | Even out skin tone while keeping fine texture on a separate layer. |
 | [Layers and composition](#layers-and-composition) | Combine photographs, editable type and vector shapes in a single project. |
 | [Film development](#film-development) | Bring a roll into the catalogue with a different conversion for each negative. |
@@ -53,7 +54,7 @@ For updates, quit TrueRenderer and back up your catalogue and projects before in
 
 *One look across a series, several exposures in a single frame, and an AI assistant when you want a second opinion.*
 
-[Match colour](#colour-across-a-series) · [Merge photos](#merge-photos) · [AI assistant](#ai-assistant) · [RAW development](#raw-development)
+[Match colour](#colour-across-a-series) · [Merge photos](#merge-photos) · [AI tools](#ai-assistant) · [RAW development](#raw-development)
 
 ### Colour across a series
 
@@ -84,24 +85,15 @@ Overlay and difference views make it easier to spot a misaligned frame. Each exp
 
 ### AI assistant
 
-A portrait retouch can look right at screen size and lose too much skin texture up close. The assistant pairs the full photograph with synchronised **1:1 details**, compares variants with the original and flags changes in texture, colour and areas outside sRGB. You decide which proposal enters the edit history. Optional local memory keeps preferences and feedback by project or camera.
-
-- **Visual search** finds photographs by description or example within the selection you choose. A contact sheet brings the matches together for rating, grouping and comparing alternate edits.
-- **Batch previews** compare a selection before and after a change. A reference frame can supply just the chosen adjustments. Reusable style cards can adapt to a whole image, a region or one face.
-- **Measurements** reveal where highlights lose detail, skin tones shift or texture softens between edits. Histograms, waveform, vectorscope and false colour help you judge the differences.
-- **Local analysis** maps sharpness, noise, texture, colour, halos, dust and scratches. Selections can isolate a subject, facial features, sky or vegetation. A portrait check compares skin samples before and after the edit. Sampled repair areas and protected regions help preserve fine detail.
-- **Compare repairs** shows how a repair looks with different samples, using cloning, healing or a combination of both. The assistant can also recommend keeping the original.
-- **Connected tools** let an authorised assistant follow an edit, point to a detail and inspect it under magnification. You choose how long access lasts. The controls and measurements also work without an AI model.
-
-**No extra AI subscription is required.** If your existing AI subscription includes image editing, **Generate and edit** lets you copy the image and instructions to your provider’s app and paste the result back. You can also run AI models locally on your Mac without a subscription or usage credits.
-
-Optional image API requests require your confirmation and may be billed separately by the provider.
+Find photos by description or example. Preview a colour match across a series, then compare skin tones and fine detail at **1:1**. You decide which edits to keep.
 
 #### Generate and edit
 
-A mask confines a repair to the cable crossing a clear sky. Other options fill a selection, transform the whole photograph, extend the canvas or create an image from text. Adjustable opacity helps you compare variations and spot seams or changes in grain.
+Brush over a cable to remove it, extend a frame or create an image from text. Keep the result on a separate layer.
 
-A repair can live on its own masked layer, ready for another pass. You can also keep a separate layered project or export a PNG. The built-in model manager lets you choose which tools to download for local repairs and image creation.
+Local tools need no AI subscription. You choose which optional third-party models to download. Each model has its own licence. External API requests require confirmation and may cost extra.
+
+**In development for Mac** · Preview **noisenotwelcome v9** on RAW and RGB images with separate noise reduction and sharpening controls. Match colour with the built-in algorithm, local masks or a compatible two-image service. When a tool needs **People and objects**, you can approve the download in **AI models**.
 
 ### A note from Antonio on photography and AI
 
@@ -343,6 +335,6 @@ Six themes, four tab styles and colour or monochrome icons customise the workspa
 
 ## Rights and credits
 
-TrueRenderer is proprietary software, available with the owner's permission under its [license](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/blob/1819af3e1da9c6f5615c5d4ba20effa26ae7532e/docs/LICENSE). See [third-party notices and photograph credits](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/blob/1819af3e1da9c6f5615c5d4ba20effa26ae7532e/docs/NOTICE.md).
+TrueRenderer is proprietary software. Beta use requires the owner’s permission. See the [TrueRenderer licence](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/blob/1819af3e1da9c6f5615c5d4ba20effa26ae7532e/docs/LICENSE) and the third-party notices supplied with your version in `ThirdPartyNotices`.
 
 The Alpi illustration is a TrueRenderer project. The four landscape samples are in the public domain. David Restivo photographed Grand Teton – Sunrise and Avalanche Lake for the National Park Service. Grand Teton – Winter and Zion – The Watchman are credited to the National Park Service.
