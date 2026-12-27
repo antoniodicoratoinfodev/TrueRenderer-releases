@@ -60,6 +60,8 @@ For updates, quit TrueRenderer and back up your catalogue and projects before in
 
 One sunset can set the palette for a whole collection. **Match colour** can extract a look from one photograph, adapt it to a different scene or learn from aligned before-and-after versions of the same shot. The grade stays on an editable layer.
 
+**Learning from a pair** (Mac preview) · A touch of warmth on one cheek can stay local. Match colour gives less weight to small retouched areas when learning the overall grade.
+
 **Check series** previews which photographs would change, which already fit and which need individual attention. A reusable style card can carry a global colour layer between TrueRenderer and TrueNegative. Each frame can retain its own light.
 
 #### Colour samples, palettes and LUTs
@@ -94,6 +96,8 @@ Brush over a cable to remove it, extend a frame or create an image from text. Ke
 Local tools need no AI subscription. You choose which optional third-party models to download. Each model has its own licence. External API requests require confirmation and may cost extra.
 
 **In development for Mac** · Preview **noisenotwelcome v9** on RAW and RGB images with separate noise reduction and sharpening controls. Match colour with the built-in algorithm, local masks or a compatible two-image service. When a tool needs **People and objects**, you can approve the download in **AI models**.
+
+**noisenotwelcome v11.1** (Mac preview) · A further option for RAW and RGB photographs. **AI models** lists tools that are ready to use, shows download sizes and lets you find a model by name or by what it does.
 
 ### A note from Antonio on photography and AI
 
@@ -148,9 +152,13 @@ In **Develop**, the same white balance can carry across a series while each fram
 
 *RAW support varies by recording mode, even on the same camera.*
 
+**Photographic v9** (Mac preview) · Colour adjustments take the camera, hue and brightness into account. Saved edits keep their earlier rendering. The test collection now covers **91 camera models and 111 recording modes**, including the Panasonic Lumix DMC-TZ70.
+
 ### From the whole shoot to the finest detail
 
 Lightweight previews make it easy to browse a shoot. At full resolution, you can check focus on an eyelash, judge the grain in a shadow or inspect the edge of a repair. Preview size leaves the final export resolution unchanged.
+
+**Preview quality** (Mac preview) · Two controls beside the zoom show the setting for the whole shoot and the one for the current photograph. A single frame can open in full detail while the rest of the series keeps its lightweight previews.
 
 <a href="assets/readme-performance.jpg"><img src="assets/readme-performance.jpg" width="510" alt="Performance settings with photo history, display precision and processing controls"></a>
 
@@ -322,6 +330,8 @@ Some effects may flatten, and blending or colours can change in other apps. The 
 ## Workspace themes
 
 Floating tools and saved layouts keep the controls you use most within reach. In the **Mac beta**, each edge can hide independently, including the top bars and filmstrip. Individual Develop sections switch off and back on with their settings intact.
+
+**Menu and tools** (Mac preview) · The menu groups commands by category. The Tools grid gives every tool the same space and type size. Develop switches come in ten styles, from a round graphite button to a power symbol with a text label.
 
 Six themes, four tab styles and colour or monochrome icons customise the workspace. The cover shows Standard. The other five themes appear below.
 
