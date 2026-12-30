@@ -16,7 +16,7 @@
 
 | Platform | Download | Version |
 |---|---|---|
-| **macOS · Apple Silicon** | **[Download for Mac — Installer PKG · 94 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-macos.20261222/TrueRenderer-0.3.1.0.181-macos-arm64.pkg)** | 0.3.1.0.181 · Beta |
+| **macOS · Apple Silicon** | **[Download for Mac — Installer PKG · 113 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.4.0.193-macos.20261230/TrueRenderer-0.3.4.0.193-macos-arm64.pkg)** | 0.3.4.0.193 · Beta |
 | **Windows · x64** | **[Download for Windows — Installer EXE · 33 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-windows.20261222/TrueRenderer-0.3.1.0.181-Setup-x64.exe)** | 0.3.1.0.181 · Beta |
 
 <!-- macos-download:end -->
@@ -32,9 +32,9 @@
 
 For updates, quit TrueRenderer and back up your catalogue and projects before installing.
 
-[Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.3.1.0.181-macos.20261222) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.3.1.0.181-windows.20261222)
+[Mac release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.3.4.0.193-macos.20261230) · [Windows release notes](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/tag/v0.3.1.0.181-windows.20261222)
 
-[Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-macos.20261222/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-windows.20261222/TrueRenderer-0.3.1.0.181-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
+[Mac checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.4.0.193-macos.20261230/SHA256SUMS.txt) · [Windows checksum](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-windows.20261222/TrueRenderer-0.3.1.0.181-Setup-x64.exe.sha256) · [All releases](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases)
 
 ## Key features
 
