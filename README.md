@@ -6,7 +6,7 @@
 
 <p align="center"><strong>The best demosaicing engine for your RAW files. Bring out the best in your photographs.</strong></p>
 
-<p align="center">TrueRenderer’s next-generation demosaicing engine makes the most of the data captured by today’s sensors, revealing fine textures, subtle shifts in colour and smooth tonal transitions. TrueRenderer gives the same care to RAW files from earlier generations of cameras, including models long out of production, to bring out their full potential and reveal details that modern RAW developers often overlook.</p>
+<p align="center">TrueRenderer’s next generation demosaicing engine makes the most of the data captured by today’s sensors, revealing fine textures, subtle shifts in colour and smooth tonal transitions. TrueRenderer gives the same care to RAW files from earlier generations of cameras, including models long out of production, to bring out their full potential and reveal details that modern RAW developers often overlook.</p>
 
 <p align="center"><strong>Because a camera that’s no longer in production deserves just as much attention as one that’s just hit the market.</strong></p>
 
