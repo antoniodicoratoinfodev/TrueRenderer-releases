@@ -2,7 +2,7 @@
 
 <h1 align="center">TrueRenderer</h1>
 
-<p align="center"><strong>RAW development, colour grading and layered retouching for macOS and Windows</strong></p>
+<p align="center"><strong>RAW development, colour grading and layered retouching for macOS and Windows · Linux coming soon</strong></p>
 
 <p align="center"><strong>The best demosaicing engine for your RAW files. Bring out the best in your photographs.</strong></p>
 
@@ -24,6 +24,7 @@
 |---|---|---|
 | **macOS · Apple Silicon** | **[Download for Mac — Installer PKG · 113 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.4.0.193-macos.20261230/TrueRenderer-0.3.4.0.193-macos-arm64.pkg)** | 0.3.4.0.193 · Beta |
 | **Windows · x64** | **[Download for Windows — Installer EXE · 33 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-windows.20261222/TrueRenderer-0.3.1.0.181-Setup-x64.exe)** | 0.3.1.0.181 · Beta |
+| **Linux** | **Coming soon** | — |
 
 <!-- macos-download:end -->
 
@@ -31,6 +32,7 @@
 
 - **Mac** · Apple Silicon, macOS 13 or later. The PKG is unsigned. The app is ad-hoc signed and has no Apple notarization.
 - **Windows** · Windows 10 or 11 x64. The EXE installer is unsigned.
+- **Linux** · Coming soon. System requirements will be listed here at launch.
 
 *Screenshots show earlier Mac betas.*
 
@@ -347,7 +349,7 @@ Six themes, four tab styles and colour or monochrome icons customise the workspa
 <tr><td align="center" colspan="2"><a href="assets/readme-theme-white.jpg"><img src="assets/readme-theme-white.jpg" width="420" alt="Grand Teton – Sunrise in the White theme"></a><br><strong>White</strong></td></tr>
 </table>
 
-<p align="center"><strong><a href="#downloads">Download TrueRenderer for Mac or Windows</a></strong> · <a href="mailto:truerenderer@gmail.com?subject=TrueRenderer%20beta%20access">Request beta access</a></p>
+<p align="center"><strong><a href="#downloads">Download TrueRenderer for Mac or Windows</a></strong> · Linux coming soon · <a href="mailto:truerenderer@gmail.com?subject=TrueRenderer%20beta%20access">Request beta access</a></p>
 
 ## Rights and credits
 
