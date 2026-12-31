@@ -4,7 +4,11 @@
 
 <p align="center"><strong>RAW development, colour grading and layered retouching for macOS and Windows</strong></p>
 
-<p align="center">One RAW file. A warm sunrise in colour and a study of the same ridge in black and white.<br>Each version has its own edit history in your local catalogue. The original stays untouched.</p>
+<p align="center"><strong>The best demosaicing engine for your RAW files. Bring out the best in your photographs.</strong></p>
+
+<p align="center">A new generation of demosaicing technology designed to bring out the character of RAW files from older cameras and extract as much information as possible from today’s sensors. Rediscover the details, colours and subtle tones that were always there in your photographs.</p>
+
+<p align="center">Try two different edits of the same photograph. Keep the warm colours of the sunrise in one version and switch to black and white in the other. Each version has its own edit history in your local catalogue, so you can pick up where you left off. The original RAW file stays untouched.</p>
 
 <p align="center"><strong><a href="#downloads">Download the beta</a></strong> · <a href="mailto:truerenderer@gmail.com?subject=TrueRenderer%20beta%20access">Request beta access</a> · <a href="#mac-beta">Mac beta · Colour, merging &amp; AI</a> · <a href="#key-features">Key features</a> · <a href="#workspace-themes">Workspace themes</a></p>
 
