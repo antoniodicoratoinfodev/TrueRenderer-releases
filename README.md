@@ -2,7 +2,7 @@
 
 <h1 align="center">TrueRenderer</h1>
 
-<p align="center"><strong>RAW development, colour grading and layered retouching for macOS and Windows · Windows on Arm, Intel Macs and Linux coming soon</strong></p>
+<p align="center"><strong>RAW development, colour grading and layered retouching for macOS and Windows</strong><br>Coming soon for Windows on Arm, Intel Macs, Linux (x64 and ARM64), Android and iOS</p>
 
 <p align="center"><strong>The best demosaicing engine for your RAW files. Bring out the best in your photographs.</strong></p>
 
@@ -26,7 +26,10 @@
 | **Windows · x64** | **[Download for Windows — Installer EXE · 33 MB](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases/releases/download/v0.3.1.0.181-windows.20261222/TrueRenderer-0.3.1.0.181-Setup-x64.exe)** | 0.3.1.0.181 · Beta |
 | **Windows · ARM64** | **Coming soon** | — |
 | **macOS · Intel** | **Coming soon** | — |
-| **Linux** | **Coming soon** | — |
+| **Linux · x64** | **Coming soon** | — |
+| **Linux · ARM64** | **Coming soon** | — |
+| **Android** | **Coming soon** | — |
+| **iOS** | **Coming soon** | — |
 
 <!-- macos-download:end -->
 
@@ -34,7 +37,7 @@
 
 - **Mac** · Apple Silicon, macOS 13 or later. The PKG is unsigned. The app is ad-hoc signed and has no Apple notarization.
 - **Windows** · Windows 10 or 11 x64. The EXE installer is unsigned.
-- **Windows on Arm, Intel Macs and Linux** · Coming soon. System requirements will be listed here at launch.
+- **Windows on Arm, Intel Macs, Linux (x64 and ARM64), Android and iOS** · Coming soon. System requirements will be listed here at launch.
 
 *Screenshots show earlier Mac betas.*
 
@@ -351,7 +354,7 @@ Six themes, four tab styles and colour or monochrome icons customise the workspa
 <tr><td align="center" colspan="2"><a href="assets/readme-theme-white.jpg"><img src="assets/readme-theme-white.jpg" width="420" alt="Grand Teton – Sunrise in the White theme"></a><br><strong>White</strong></td></tr>
 </table>
 
-<p align="center"><strong><a href="#downloads">Download for Apple Silicon or Windows x64</a></strong> · Windows on Arm, Intel Macs and Linux coming soon · <a href="mailto:truerenderer@gmail.com?subject=TrueRenderer%20beta%20access">Request beta access</a></p>
+<p align="center"><strong><a href="#downloads">Download for Apple Silicon or Windows x64</a></strong> · <a href="mailto:truerenderer@gmail.com?subject=TrueRenderer%20beta%20access">Request beta access</a><br>Coming soon for Windows on Arm, Intel Macs, Linux (x64 and ARM64), Android and iOS</p>
 
 ## Rights and credits
 
