@@ -8,7 +8,7 @@
 
 <p align="center">TrueRenderer’s next-generation demosaicing engine makes the most of the data captured by today’s sensors, revealing fine textures, subtle shifts in colour and smooth tonal transitions. Revisit RAW files from earlier cameras and rediscover details you may have missed the first time.</p>
 
-<p align="center">Try two different edits of the same photograph. Keep the warm colours of the sunrise in one version and switch to black and white in the other. Each version has its own edit history in your local catalogue, so you can pick up where you left off. The original RAW file stays untouched.</p>
+<p align="center">Create multiple versions of any photograph. Each version has its own edit history in your local catalogue, so you can revisit an earlier step or pick up where you left off without affecting the other versions. Editing is non-destructive, so your original file always stays intact.</p>
 
 <p align="center"><strong><a href="#downloads">Download the beta</a></strong> · <a href="mailto:truerenderer@gmail.com?subject=TrueRenderer%20beta%20access">Request beta access</a> · <a href="#mac-beta">Mac beta · Colour, merging &amp; AI</a> · <a href="#key-features">Key features</a> · <a href="#workspace-themes">Workspace themes</a></p>
 
